@@ -124,7 +124,7 @@ color: 98ffa9
 "rotationLimit": 361,
 "reload": 15,
 "recoil": 5,
-"inaccuracy": 15,
+"inaccuracy": 12,
 "shootSound": "shootToxopidShotgun"
 "shootSoundVolume": 0.8
 "shootCone": 60,
@@ -210,7 +210,7 @@ shoot: {
 	"rotationLimit": 361,
 	"reload": 15,
 	"recoil": 5,
-	"inaccuracy": 15,
+	"inaccuracy": 12,
 	"shootSound": "shootToxopidShotgun"
 	"shootSoundVolume": 0.8
 	"shootCone": 60,
