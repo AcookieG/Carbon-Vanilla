@@ -87,15 +87,15 @@
 	"rotateSpeed": 1,
 	shoot: {
 		type: ShootSpread
-		shots: 40
-		spread: 1
+		shots: 30
+		spread: 1.5
 		}
 		"bullet": {
 			"type": "ContinuousFlameBulletType",
 			"shootEffect": "shootSmallFlame"
 				"lifetime": 30
 				"length": 160
-				"damage": 26
+				"damage": 32
 				"flareColor": ec7458aa
 				"colors":[ec745855,ec7458aa,ff9c5a,ffffff]
 				hitEffect: hitFlameSmall
