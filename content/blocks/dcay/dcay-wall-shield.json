@@ -3,9 +3,9 @@
 	"name": "Phase Decay Shielded Wall",
 	"description": "A large Phase Decay wall with shield technologies. Extremely resistant to piercing.",
 	"size": 2,
-	"health": 3150,
+	"health": 2150,
 	"radius": 30,
-	"shieldHealth": 1200,
+	"shieldHealth": 2000,
 	"sides": 20,
 	"rotation": 0
 	"cooldownNormal": 2.2,
