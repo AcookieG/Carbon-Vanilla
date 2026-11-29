@@ -35,7 +35,6 @@
 { "item": "carbon-fiber", "amount": 60 },
 { "item": "chip", "amount": 60 },
 { "item": "circuit", "amount": 60 },
-{ "item": "dense", "amount": 60 },
 { "item": "flex-joint", "amount": 60 },
 { "item": "phase-decay", "amount": 60 },
 { "item": "shell", "amount": 60 },

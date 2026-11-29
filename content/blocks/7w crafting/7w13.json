@@ -64,7 +64,7 @@
 	},
 	"requirements": [
 		{ "item": "flex-joint", "amount": 60 },
-		{ "item": "dense", "amount": 100 },
+		{ "item": "thorium", "amount": 100 },
 		{ "item": "phase-decay", "amount": 40 },
 		{ "item": "circuit", "amount": 80 },
 	],

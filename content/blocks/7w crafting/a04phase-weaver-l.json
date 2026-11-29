@@ -48,7 +48,7 @@
 		},
 	},
 	"requirements": [
-		{ "item": "dense", "amount": 50 },
+		{ "item": "titanium", "amount": 110 },
 		{ "item": "silicon", "amount": 60 },
 		{ "item": "thorium", "amount": 90 },
 		{ "item": "metaglass", "amount": 60 },

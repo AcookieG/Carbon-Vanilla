@@ -5,7 +5,7 @@
 	"type": "ItemTurret",
 	"health": 1305,
 	"size": 3,
-	"reload": 6,
+	"reload": 9,
 	"shake": 0.3,
 	"range": 280,
 	"ammoUseEffect": "casing3",

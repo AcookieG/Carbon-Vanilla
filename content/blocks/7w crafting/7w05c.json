@@ -93,7 +93,7 @@
 	},
 	"requirements": [
 		{ "item": "flex-joint", "amount": 90 },
-		{ "item": "dense", "amount": 60 },
+		{ "item": "titanium", "amount": 60 },
 		{ "item": "plastanium", "amount": 120 },
 		{ "item": "circuit", "amount": 40 },
 	],

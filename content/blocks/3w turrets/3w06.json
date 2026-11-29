@@ -3,7 +3,7 @@
 	"description": '''
 	Rains heavy fire against the enemy.
 	''',
-	"details": "A mass-firing area denial turret. Rendered walls basically useless, the first trigger to the arms race."
+	"details": "A large area-denial turret."
 	"type": "ItemTurret",
 	"health": 1130,
 	"size": 2,
@@ -208,7 +208,7 @@ splashDamageRadius:36.0,
 	"requirements": [
 		{ "item": "copper", "amount": 240 },
 		{ "item": "titanium", "amount": 190 },
-		{ "item": "dense", "amount": 70 },
+		{ "item": "graphite", "amount": 70 },
 	],
 	"buildCostMultiplier": 1.5,
 	"category": "turret",

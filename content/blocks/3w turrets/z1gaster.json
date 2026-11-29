@@ -13,7 +13,7 @@
 	"hasPower": true
 	"force": 0,
 	"scaledForce": 0,
-	"damage": 8,
+	"damage": 6,
 	"laserWidth": 0.4,
 	"laserColor": "ff0000"
 	"status": "melting"

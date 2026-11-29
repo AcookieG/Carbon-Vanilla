@@ -47,7 +47,7 @@
 	},
 	"requirements": [
 		{ "item": "silicon", "amount": 120 },
-		{ "item": "dense", "amount": 80 },
+		{ "item": "thorium", "amount": 80 },
 		{ "item": "metaglass", "amount": 150 },
 		{ "item": "phase-fabric", "amount": 30 }
 	],
