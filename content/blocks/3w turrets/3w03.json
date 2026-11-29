@@ -8,13 +8,12 @@
 	"health": 840,
 	"size": 1,
 	"reload": 300,
-	"range": 250,
+	"range": 208,
 	fogRadiusMultiplier:0
 	"recoil":2,
 	"ammoPerShot":4,
 	"maxAmmo":30,
 	"ammoUseEffect": "casing3",
-	"shootSound": "pulseBlast",
 	"shootCone": 0.1,
 	"hasLiquids": true,
 	"rotateSpeed": 0.5,
@@ -53,10 +52,8 @@
 	"ammoTypes": {
 		"copper": {
 "type": "BasicBulletType",
-lifetime:35,
+lifetime:26,
 speed:8.0,
-drag:0.01,
-accel:0.00,
 backColor:d39169,
 frontColor:eac1a8,
 hitColor:eac1a8,
@@ -86,7 +83,6 @@ trailWidth:2.0,
 		}
 		"shell": {
 "type": "BasicBulletType",
-accel:0.02,
 lifetime:13,
 speed:16.0,
 backColor:3c3c4f,

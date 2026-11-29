@@ -85,8 +85,6 @@
 "type": "BasicBulletType",
 lifetime:25,
 speed:12.0,
-drag:0.00,
-accel:0.01,
 backColor:dae1ee,
 hitColor:dae1ee,
 
