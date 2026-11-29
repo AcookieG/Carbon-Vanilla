@@ -4,7 +4,7 @@
 	"type": "LiquidTurret",
 	"health": 720,
 	"size": 1,
-	"reload": 5,
+	"reload": 10,
 	"range": 80,
 	fogRadiusMultiplier:0
 	"liquidCapacity": 10
@@ -57,9 +57,10 @@
 	},
 	"requirements": [
 		{ "item": "copper", "amount": 40 },
-		{ "item": "metaglass", "amount": 40 },
+		{ "item": "lead", "amount": 40 },
+		{ "item": "metaglass", "amount": 45 },
 	],
-	"buildCostMultiplier": 2.0,
+	"buildCostMultiplier": 1.5,
 	"category": "turret",
 	"research": "duo"
 }

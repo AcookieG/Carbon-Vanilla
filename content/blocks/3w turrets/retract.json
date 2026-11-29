@@ -17,7 +17,7 @@
 	"laserWidth": 0.5,
 	"laserColor": "ffffff50"
 	"consumes": {
-		"power": 0.5
+		"power": 2.5
 	},
 	"requirements": [
 		{ "item": "graphite", "amount": 30 },

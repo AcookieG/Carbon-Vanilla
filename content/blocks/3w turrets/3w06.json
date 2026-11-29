@@ -76,7 +76,7 @@ velocityScaleRandMax:1.1,
 lifeScaleRandMin:0.9,
 lifeScaleRandMax:1.1,
 
-splashDamage:23,
+splashDamage:14,
 splashDamageRadius:22.0,
 		}
 		"pyratite": {
@@ -116,7 +116,7 @@ incendAmount:2.0,
 incendSpread:8.0,
 incendChance:0.5,
 
-splashDamage:52,
+splashDamage:42,
 splashDamageRadius:22.0,
 		}
 		"thorium": {
@@ -177,7 +177,7 @@ trailParam:3.0,
 trailLength:4.0,
 trailWidth:4.0,
 
-splashDamage:70,
+splashDamage:50,
 splashDamageRadius:36.0,
 		}
 	},

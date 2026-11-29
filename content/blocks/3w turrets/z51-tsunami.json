@@ -17,7 +17,6 @@
 	"hasLiquids": true,
 	"cooldownTime": 50,
 	"inaccuracy": 1,
-	"velocityRnd": 0,
 	"ammoPerShot": 6,
 	"shoot": {
 		"type": "ShootSpread",
