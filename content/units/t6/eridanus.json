@@ -103,8 +103,8 @@
 	"bullet": {
 		type: ShrapnelBulletType
 		length: 100
-		damage: 80
 		width: 18
+		damage: 80
 		serrationLenScl: 4
 		serrationSpaceOffset: 30
 		serrationFadeOffset: 0

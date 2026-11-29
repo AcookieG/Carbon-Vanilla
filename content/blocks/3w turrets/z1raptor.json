@@ -18,56 +18,6 @@
 	"xRand": 2.9,
 	"velocityRnd": 0.11,
 	"ammoTypes": {
-		"plastanium": {
-			"type": "FlakBulletType",
-			"rangeChange": 80,
-			"inaccuracy": 17,
-			"drawsize": 220,
-			"damage": 45,
-			"ammoMultiplier": 2,
-			collidesAir: true
-			collidesGround: true
-			collidesTiles: true
-			"width": 8,
-			"height": 12,
-			"reloadMultiplier": 1.25,
-			"lifetime": 28,
-			"shrinkY": 0,
-			"shootEffect": "shootBig",
-			backColor: a1b46e,
-			"speed": 10,
-			"explodeRange": 40
-			"homingPower": 0.015,
-			"homingRange": 48,
-			"fragBullets": 3,
-			"fragBullet": {
-				"type": "BasicBulletType",
-				backColor: ffffff
-				"damage": 30,
-				"speed": 1.25,
-				"velocityScaleRandMin": 2.5
-				"velocityScaleRandMax": 4.5
-				"lifetime": 7,
-				"shrinkY": 0.5,
-				"despawnEffect": none
-				"homingPower": 0.03,
-				"homingRange": 40,
-				"fragBullets": 2,
-				"fragBullet": {
-					"type": "BasicBulletType",
-					backColor: ffffff
-					"damage": 15,
-					"speed": 1.5,
-				"velocityScaleRandMin": 1.5
-				"velocityScaleRandMax": 3
-					"lifetime": 24,
-					"shrinkY": 0.9,
-					"despawnEffect": none
-					"homingPower": 0.03,
-					"homingRange": 40,
-			},
-			},
-		},
 		"thorium": {
 			"type": "BasicBulletType",
 			"drawsize": 230,
