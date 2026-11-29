@@ -15,7 +15,7 @@
 	"hasLiquids": true,
 	"inaccuracy": 7,
 	"velocityRnd": 0.2,
-		"targetGround": false
+	"targetGround": true
 	"xRand": 1,
 "shoot": {
 	"type": "ShootMulti",
@@ -150,7 +150,9 @@
 		"metaglass": {
 			"type": "FlakBulletType",
 			"drawsize": 240,
-			"collideAir": true
+			collidesAir: true
+			collidesGround: true
+			collidesTiles: true
 			"damage": 32,
 			"ammoMultiplier": 3,
 			"width": 8,
@@ -175,7 +177,9 @@
 		"surge-alloy": {
 			"type": "FlakBulletType",
 			"drawsize": 240,
-			"collideAir": true
+			collidesAir: true
+			collidesGround: true
+			collidesTiles: true
 			"damage": 22,
 			"ammoMultiplier": 2,
 			"width": 8,
@@ -196,7 +200,9 @@
 			"type": "FlakBulletType",
 			"backColor": "768a9a",
 			"drawsize": 240,
-			"collideAir": true
+			collidesAir: true
+			collidesGround: true
+			collidesTiles: true
 			"damage": 42,
 			"ammoMultiplier": 1,
 			"width": 8,
@@ -211,8 +217,8 @@
 			"homingRange": 40,
 			explodeRange: 22
 			"fragRandomSpread": 0,
-			"fragSpread": 25,
-			"fragBullets": 5,
+			"fragSpread": 30,
+			"fragBullets": 3,
 			"fragBullet": {
 				"type": "ShrapnelBulletType"
 				length: 40
