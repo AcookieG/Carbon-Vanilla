@@ -4,8 +4,8 @@
 	"type": "LiquidTurret",
 	"health": 720,
 	"size": 1,
-	"reload": 4,
-	"range": 100,
+	"reload": 5,
+	"range": 80,
 	fogRadiusMultiplier:0
 	"liquidCapacity": 10
 	"shootEffect": "shootLiquid",
@@ -24,24 +24,23 @@
 "water": {
 	"type": "liquidBulletType",
 	"liquid": water
-		"shootEffect": "shootLiquid",
+	"shootEffect": "shootLiquid",
 	"knockback": 0.7,
-	"drag": 0.005,
-	"rangeChange": 20,
+	"drag": 0.03,
 	"status": "wet",
 	"lightOpacity": 0
 },
 "oil": {
 	"type": "liquidBulletType",
 	"liquid": oil
-		"shootEffect": "shootLiquid",
-	"drag": 0.01,
+	"shootEffect": "shootLiquid",
+	"drag": 0.03,
 	"status": "tarred",
 },
 "slag": {
 	"type": "liquidBulletType",
-	"drag": 0.01,
-		"shootEffect": "shootLiquid",
+	"drag": 0.03,
+	"shootEffect": "shootLiquid",
 	"damage": 3,
 	"liquid": slag
 	"ammoMultiplier": 3,
@@ -50,8 +49,8 @@
 "cryofluid": {
 	"type": "liquidBulletType",
 	"liquid": cryofluid
-		"shootEffect": "shootLiquid",
-	"drag": 0.01,
+	"shootEffect": "shootLiquid",
+	"drag": 0.03,
 	"ammoMultiplier": 3,
 	"status": "freezing",
 },

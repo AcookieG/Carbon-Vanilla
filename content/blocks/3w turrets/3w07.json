@@ -96,7 +96,7 @@ shrinkX:0.1,
 ShrinkY:0.5,
 shrinkInterp:swingIn,
 sprite:bullet,
-damage:130,
+damage:110,
 hitSize:8,
 drawSize:120,
 spin:0.0
@@ -109,10 +109,10 @@ ammoMultiplier:2.0,
 reloadMultiplier:1.3,
 
 knockback:-5
-pierce:true,
-pierceBuilding:true,
-pierceCap:13,
+pierceArmor: true
 shieldDamageMultiplier:0.5,
+
+reloadMultiplier: 1.5,
 
 trailColor:dae1ee,
 trailChance:1,
@@ -136,7 +136,7 @@ shrinkX:0.1,
 ShrinkY:0.4,
 shrinkInterp:swingIn,
 sprite:bullet,
-damage:310,
+damage:210,
 hitSize:8,
 drawSize:120,
 spin:0.0
@@ -149,11 +149,10 @@ smokeEffect:randLifeSpark,
 
 knockback:20
 pierce:true,
+pierceArmor: true
 pierceBuilding:true,
-pierceCap:6,
-
-status:disarmed,
-statusDuration:120,
+pierceCap:3,
+shieldDamageMultiplier:0.5,
 
 trailChance:1.0,
 trailParam:1.0,
@@ -170,7 +169,7 @@ backColor:626f9b,
 hitColor:626f9b,
 width:8.0,
 height:12.0,
-damage:640,
+damage:430,
 hitSize:4,
 drawSize:120,
 
@@ -217,10 +216,11 @@ shootEffect:{
 ]
 }
 smokeEffect:railHit,
-reloadMultiplier:2,
 pierce:true,
+pierceArmor: true
 pierceBuilding:true,
-pierceCap:6,
+pierceCap:3,
+shieldDamageMultiplier:0.5,
 
 trailChance:0.0,
 trailParam:2.0,

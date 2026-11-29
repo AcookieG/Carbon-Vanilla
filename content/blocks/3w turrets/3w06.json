@@ -153,22 +153,7 @@ hitEffect:{
 			sparkStroke: 3
 			sparkLen: 8
 			},
-despawnEffect:{
-			type: ExplosionEffect
-			lifetime: 30
-			waveRad: 0
-			waveLife: 1
-			waveStroke: 0
-			sparkColor:f595be
-			smokeColor:f595be
-			smokeSize: 5
-			smokes: 8
-			smokeRad: 45
-			sparks: 10
-			sparkRad: 45
-			sparkStroke: 3
-			sparkLen: 8
-			},
+despawnEffect: none
 shootEffect:shootBig,
 smokeEffect:shootBigSmoke,
 inaccuracy:10.0,
@@ -183,9 +168,6 @@ lifeScaleRandMax:1.2,
 buildingDamageMultiplier:0.75,
 shieldDamageMultiplier:3.0,
 knockback:8.0
-
-status:disarmed,
-statusDuration:120,
 
 despawnShake:2.0,
 
