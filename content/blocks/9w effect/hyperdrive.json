@@ -7,8 +7,8 @@
 	"range": 28,
 	"hasPower": true
 	"itemCapacity": 10,
-	"speedBoost": 3,
-    "speedBoostPhase": 7,
+	"speedBoost": 2,
+    "speedBoostPhase": 3,
     "phaseRangeBoost": 40,
     "consumes": { 
         "power": 80,
@@ -22,7 +22,7 @@
 		{ "item": "phase-decay", "amount": 95 },
 		{ "item": "lead", "amount": 350 },
 		{ "item": "plastanium", "amount": 190 },
-   	{ "item": "dense", "amount": 120 }
+   	{ "item": "titanium", "amount": 120 }
    	{ "item": "circuit", "amount": 40 }
 	],
 	"category": "effect",

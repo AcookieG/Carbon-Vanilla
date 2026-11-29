@@ -51,7 +51,7 @@
 		},
 	},
 	"requirements": [
-		{ "item": "dense", "amount": 30 },
+		{ "item": "titanium", "amount": 30 },
 		{ "item": "silicon", "amount": 120 },
 		{ "item": "carbon-fiber", "amount": 50 },
 		{ "item": "copper", "amount": 160 },

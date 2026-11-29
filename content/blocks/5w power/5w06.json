@@ -16,7 +16,7 @@
 	"requirements": [
 		{ "item": "graphite", "amount": 90 },
 		{ "item": "silicon", "amount": 80 },
-		{ "item": "dense", "amount": 20 },
+		{ "item": "titanium", "amount": 30 },
 	],
 	"drawer": {
 		"type": "DrawMulti",

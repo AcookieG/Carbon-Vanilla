@@ -13,7 +13,7 @@ Cools hot Slag to extract heat and power.
 	"powerProduction": 6,
 	"requirements": [
 		{ "item": "thorium", "amount": 60 },
-		{ "item": "dense", "amount": 40 },
+		{ "item": "titanium", "amount": 40 },
 		{ "item": "graphite", "amount": 70 },
 	],
 	"drawer": {
