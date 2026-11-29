@@ -19,8 +19,8 @@
 	"ammoPerShot": 6,
 	"shoot": {
 		"type": "ShootSpread",
-		"shots": 10,
-		"spread": 3,
+		"shots": 15,
+		"spread": 2.5,
 		"shotDelay": 0,
 	},
 	"drawer": {
@@ -65,7 +65,7 @@
 				"speed": 5,
 				"hitGround": true,
 				"hitAir": true,
-				"drawSize": 250,
+				"drawSize": 300,
 				"despawnShake": 0.1,
 				"hitSound": explosionBig,
 				"liquid": slag,
@@ -75,7 +75,7 @@
 				"puddleAmount": 12,
 				"status": "burning",
 				"statusDuration": 300,
-				reloadMultiplier:2,
+				reloadMultiplier:4,
 			}
 		"titanium": {
 				"type": "liquidBulletType",
@@ -86,7 +86,7 @@
 				"speed": 5,
 				"hitGround": true,
 				"hitAir": true,
-				"drawSize": 250,
+				"drawSize": 300,
 				"despawnShake": 0.1,
 				"hitSound": explosionBig,
 				"liquid": cryofluid,
@@ -96,7 +96,7 @@
 				"puddleAmount": 12,
 				"status": "freezing",
 				"statusDuration": 300,
-				reloadMultiplier:2,
+				reloadMultiplier:4,
 			}
 		"carbon-fiber": {
 			"type": "BasicBulletType",
@@ -118,7 +118,7 @@
 
 			"type": "BasicBulletType",
 			"despawnHit": true,
-			"damage": 12,
+			"damage": 22,
 			"instantDisapear": false
 			"lifetime": 30
 			"speed": 6
@@ -130,7 +130,7 @@
 			"pierceBuilding": true
 			"intervalBullets": 1,
 			"despawnEffect": instTrail,
-			"bulletInterval": 5,
+			"bulletInterval": 2,
 			"intervalBullet": {
 				"type": "FireBulletType",
 				"colorFrom": "f4f4f4",
