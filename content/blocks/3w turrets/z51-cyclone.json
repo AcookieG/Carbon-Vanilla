@@ -201,7 +201,7 @@
 			"ammoMultiplier": 1,
 			"width": 8,
 			"height": 12,
-			"reloadMultiplier": 0.5,
+			"reloadMultiplier": 0.2,
 			"lifetime": 35,
 			"bulletShrink": 0,
 			"shootEffect": "shootBig",
@@ -209,16 +209,15 @@
 			"speed": 8,
 			"homingPower": 0.05,
 			"homingRange": 40,
-			explodeRange: 34
+			explodeRange: 22
 			"fragRandomSpread": 0,
 			"fragSpread": 25,
 			"fragBullets": 5,
 			"fragBullet": {
 				"type": "ShrapnelBulletType"
-				length: 50
-				width: 8
+				length: 40
+				width: 6
 				"damage": 51,
-				"lifetime": 15,
 				serrationLenScl: 4
 				serrationSpaceOffset: 30
 				serrationFadeOffset: 0
