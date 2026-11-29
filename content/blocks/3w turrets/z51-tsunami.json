@@ -6,7 +6,7 @@
 	"size": 3,
 	"reload": 60,
 	"shake": 0.2,
-	"range": 190,
+	"range": 180,
 	"minRange": 64,
 	"drawMinRange": true,
 	"ammoUseEffect": none,
@@ -61,7 +61,7 @@
 				"damage": 22,
 				"width": 20,
 				"height": 20,
-				"lifetime": 40,
+				"lifetime": 36,
 				"speed": 5,
 				"hitGround": true,
 				"hitAir": true,
@@ -82,7 +82,7 @@
 				"damage": 22,
 				"width": 20,
 				"height": 20,
-				"lifetime": 40,
+				"lifetime": 36,
 				"speed": 5,
 				"hitGround": true,
 				"hitAir": true,
@@ -112,13 +112,13 @@
 			"absorbable": false,
 			"despawnEffect": none,
 			"hitEffect": none,
-			"fragBullets": 2,
-			"fragRandomSpread": 5,
+			"fragBullets": 3,
+			"fragRandomSpread": 6,
 			"fragBullet": {
 
 			"type": "BasicBulletType",
 			"despawnHit": true,
-			"damage": 22,
+			"damage": 14,
 			"instantDisapear": false
 			"lifetime": 30
 			"speed": 6
