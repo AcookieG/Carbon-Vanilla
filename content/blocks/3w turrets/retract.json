@@ -11,7 +11,7 @@
 	"targetGround": true
 	"rotateSpeed": 3,
 	"hasPower": true
-	"force": 65,
+	"force": 32,
 	"scaledForce": 0,
 	"damage": 0,
 	"laserWidth": 0.5,

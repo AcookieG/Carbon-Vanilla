@@ -11,9 +11,9 @@
 	"targetGround": true
 	"rotateSpeed": 1,
 	"hasPower": true
-	"force": 0,
+	"force": -1,
 	"scaledForce": 0,
-	"damage": 6,
+	"damage": 3,
 	"laserWidth": 0.4,
 	"laserColor": "ff0000"
 	"status": "melting"
