@@ -106,7 +106,7 @@ Conducts power.
 		]
 	},
 	"consumes": {
-		"power": 10,
+		"power": 5,
 	},
 	"category": "power",
 	"conductivePower": true

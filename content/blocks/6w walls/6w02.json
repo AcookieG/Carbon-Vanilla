@@ -2,7 +2,7 @@
 	"name": "Large Slate Wall",
 	"description": "Has more health and shrapnel.",
 	"type": "Wall",
-	"health": 1200,
+	"health": 1000,
 	"size": 2,
 	"requirements": [
 		{ "item": "slate", "amount": 24 }
@@ -28,7 +28,7 @@
 		"fragBullets": 20,
 		"fragBullet": {
 			"type": "BasicBulletType",
-			"damage": 44,
+			"damage": 22,
 			"lifeTime": 13,
 			"speed": 7,
 			"width": 3,

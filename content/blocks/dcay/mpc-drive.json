@@ -1,11 +1,11 @@
 {
 	"type": "MassDriver",
 	"name": "Mass Production Drive"
-	"description": "Quickly transports items in large batches. Requires no power.",
+	"description": "Transports items over very large distances. Requires no power.",
 	"health": 620,
 	"size": 3,
-	"itemCapacity": 100,
-	"range": 800,
+	"itemCapacity": 80,
+	"range": 600,
 	"rotateSpeed": 24,
 	"reloadTime": 60,
 	"shake": 2,

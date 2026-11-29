@@ -1,7 +1,7 @@
 {
   "type": "Conduit",
   "name": "Mass Production Conduit"
-  "description": "Its high resistance cell allows for almost limitless fluid pressure, but leaks can be deadly. Can work up to 4000 liquid per second."
+  "description": "Its high resistance cell allows for almost limitless fluid pressure, but leaks can be deadly."
   "health": 120,
   "leaks": true,
   "liquidPressure": 64,

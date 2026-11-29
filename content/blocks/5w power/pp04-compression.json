@@ -10,7 +10,7 @@
 	"liquidCapacity": 150
 	"hasLiquids": true,
 	"hasItems": true,
-	"powerProduction": 25,
+	"powerProduction": 15,
 	"heating": 0.01,
 	"itemDuration": 180,
 	"fuelItem": "copper"

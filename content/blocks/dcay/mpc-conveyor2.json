@@ -6,7 +6,7 @@
   "unloadEffect": "steam"
   "health": 210,
   "speed": 0.2,
-  "itemCapacity": 300,
+  "itemCapacity": 200,
   "requirements": [
     "chip/1",
     "phase-decay/10"

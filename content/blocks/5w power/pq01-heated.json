@@ -54,7 +54,7 @@
 		]
 	},
 	"consumes": {
-		"power": 30,
+		"power": 10,
 	},
 	"category": "power",
 	"conductivePower": true

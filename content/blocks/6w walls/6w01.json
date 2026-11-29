@@ -2,7 +2,7 @@
 	"name": "Slate Wall",
 	"description": "Very brittle, explodes into shards when desrtoyed.",
 	"type": "Wall",
-	"health": 300,
+	"health": 250,
 	"size": 1,
 	"requirements": [
 		{ "item": "slate", "amount": 6 }
@@ -28,7 +28,7 @@
 		"fragBullets": 6,
 		"fragBullet": {
 			"type": "BasicBulletType",
-			"damage": 30,
+			"damage": 18,
 			"lifeTime": 13,
 			"speed": 6,
 			"width": 3,

@@ -7,7 +7,7 @@
 	"baseExplosiveness": 0,
 	"hasLiquids": false,
 	"hasItems": true,
-	"powerProduction": 18,
+	"powerProduction": 10,
 	"itemDuration": 10,
 	"consumes": {
 		"items": {

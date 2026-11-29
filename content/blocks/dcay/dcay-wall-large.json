@@ -2,7 +2,7 @@
 	"name": "Large Phase Decay Wall",
 	"description": "An extremely strong wall, made from a durable material. Deflects bullets.",
 	"type": "Wall",
-	"health": 11280,
+	"health": 4800,
 	"size": 2,
 	"requirements": [
 		{ "item": "surge-alloy", "amount": 8 },

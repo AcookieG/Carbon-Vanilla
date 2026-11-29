@@ -4,7 +4,7 @@
   "description": "Re-routes items from a belt to another.",
   "health": 210,
   "speed": 0.2,
-  "itemCapacity": 800,
+  "itemCapacity": 200,
   "requirements": [
     "chip/4",
     "phase-decay/20"

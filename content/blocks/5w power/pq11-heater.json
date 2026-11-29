@@ -18,7 +18,7 @@ Conducts power.
 	"explosionDamage": 40,
 	"hasLiquids": true,
 	"hasItems": false,
-	"powerProduction": 50,
+	"powerProduction": 20,
 	"heatOutput": 48,
 	"warmupSpeed": 0.7,
 	"itemDuration": 1,

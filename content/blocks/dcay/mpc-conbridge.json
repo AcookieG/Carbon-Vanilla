@@ -2,7 +2,6 @@
 	"name": "Mass Production Liquid Bridge",
 	"type": "LiquidBridge",
 	"description": "Its high resistance cell allows for almost extreme high fluid pressures.",
-	"liquidCapacity": 4600,
 	"size": 1,
 	"health": 160,
 	"category": "liquid",
