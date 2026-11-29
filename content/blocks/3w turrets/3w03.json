@@ -51,15 +51,15 @@
 		]
 	},
 	"ammoTypes": {
-		"scrap": {
+		"copper": {
 "type": "BasicBulletType",
 lifetime:35,
 speed:8.0,
 drag:0.01,
 accel:0.00,
-backColor:666666,
-frontColor:9b928b,
-hitColor:9b928b,
+backColor:d39169,
+frontColor:eac1a8,
+hitColor:eac1a8,
 
 width:12.0,
 height:18.0,
@@ -78,7 +78,7 @@ smokeEffect:colorSparkBig,
 inaccuracy:12.0,
 ammoMultiplier:1.0,
 
-trailColor:9b928b,
+trailColor:eac1a8,
 trailChance:0.7,
 trailParam:2.0,
 trailLength:8.0,
@@ -114,7 +114,7 @@ trailLength:12.0,
 		}
 	},
 	"consumes": {
-		"power": 2,
+		"power": 3,
 		"coolant": {
 		"amount": 0.1
 		}

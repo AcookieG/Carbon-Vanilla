@@ -229,7 +229,7 @@ trailLength:12.0,
 		}
 	},
 	"consumes": {
-		"power": 3,
+		"power": 10,
 		"coolant": {
 		"amount": 0.3
 		}
@@ -238,8 +238,8 @@ trailLength:12.0,
 	"requirements": [
 		{ "item": "copper", "amount": 210 },
 		{ "item": "flex-joint", "amount": 70 },
-		{ "item": "titanium", "amount": 190 },
-		{ "item": "circuit", "amount": 160 },
+		{ "item": "titanium", "amount": 120 },
+		{ "item": "circuit", "amount": 80 },
 	],
 	"category": "turret",
 	"research": "3w03"

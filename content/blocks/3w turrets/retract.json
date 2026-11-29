@@ -4,12 +4,12 @@
 	"type": "TractorBeamTurret",
 	"health": 650,
 	"size": 2,
-	"range": 300,
+	"range": 240,
 	"hasLiquids": false,
 	"inaccuracy": 0,
 	"targetAir": true
 	"targetGround": true
-	"rotateSpeed": 16,
+	"rotateSpeed": 3,
 	"hasPower": true
 	"force": 65,
 	"scaledForce": 0,
@@ -17,7 +17,7 @@
 	"laserWidth": 0.5,
 	"laserColor": "ffffff50"
 	"consumes": {
-		"power": 2.5
+		"power": 4
 	},
 	"requirements": [
 		{ "item": "graphite", "amount": 30 },
