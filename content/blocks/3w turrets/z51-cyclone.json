@@ -109,7 +109,6 @@
 			collidesTiles: true
 			"width": 8,
 			"height": 12,
-			"reloadMultiplier": 0.5,
 			"lifetime": 28,
 			"shrinkY": 0,
 			"shootEffect": "shootBig",
@@ -217,7 +216,7 @@
 			"homingRange": 40,
 			explodeRange: 22
 			"fragRandomSpread": 0,
-			"fragSpread": 30,
+			"fragSpread": 45,
 			"fragBullets": 3,
 			"fragBullet": {
 				"type": "ShrapnelBulletType"
