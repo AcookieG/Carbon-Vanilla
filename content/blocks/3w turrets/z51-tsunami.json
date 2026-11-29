@@ -15,12 +15,12 @@
 	"shootCone": 15,
 	"hasLiquids": true,
 	"cooldownTime": 50,
-	"inaccuracy": 1,
+	"inaccuracy": 0,
 	"ammoPerShot": 6,
 	"shoot": {
 		"type": "ShootSpread",
-		"shots": 15,
-		"spread": 2.5,
+		"shots": 10,
+		"spread": 3,
 		"shotDelay": 0,
 	},
 	"drawer": {
@@ -129,7 +129,7 @@
 			"pierceCap": 3
 			"pierceBuilding": true
 			"intervalBullets": 1,
-			"intervalRandomSpread": 2.5,
+			"despawnEffect": instTrail,
 			"bulletInterval": 5,
 			"intervalBullet": {
 				"type": "FireBulletType",
@@ -141,15 +141,13 @@
 				"height": 20,
 				"status": "melting",
 				"statusDuration": 300
-				"lifetime": 10
-				"velMin": 0.5
-				"velMax": 1.5
+				"lifetime": 1
 				"hitGround": true
 				"hitAir": true
 				"drawSize": 250
 				"despawnShake": 0.1
 				"hitSound": explosionBig,
-				"despawnEffect": instTrail,
+				"despawnEffect": none,
 			}
 			}
 		}
