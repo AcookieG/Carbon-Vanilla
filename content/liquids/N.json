@@ -4,10 +4,10 @@
 	"incinerable": true,
 	"name": "Freezing Gas",
 	"coolant": true,
-	"color": "5ec1bf",
-	"colorFrom": "5ec1bf",
-	"colorTo": "5ec1bf",
-	"gasColor": "5ec1bf"
+	"color": "8dee97",
+	"colorFrom": "8dee97",
+	"colorTo": "8dee97",
+	"gasColor": "8dee97"
 	"blockReactive": true,
 	"viscosity": 0.3,
 	"heatCapacity": 0.8,
