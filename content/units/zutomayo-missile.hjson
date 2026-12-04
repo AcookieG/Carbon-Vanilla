@@ -171,6 +171,9 @@ weapons: [
 			height: 15
 			keepVelocity: false
 
+			"liquid": slag,
+			"puddleLiquid": slag,
+
 			intervalBullets: 2
 			intervalRandomSpread: 45
 			bulletInterval: 1
