@@ -60,7 +60,7 @@ weapons: [
 			waveRad: 2400
 			waveLife: 360
 			waveStroke: 30
-			smokeColor: bf92f9
+			smokeColor: ec7458aa
 			smokeSize: 80
 			smokes: 100
 			smokeRad: 200
@@ -80,7 +80,7 @@ weapons: [
 			sparkRad: 500
 			sparkStroke: 10
 			sparkLen: 15
-			sparkColor: bf92f9
+			sparkColor: ec7458aa
 			waveColor: ffffffff
 			}
 			{
@@ -117,12 +117,13 @@ weapons: [
 			colorTo: 00000010
 			damage: 22000
 			instantDisapear: false
-			speed: 120
-			lifetime: 60
+			speed: 80
+			lifetime: 80
 
 			trailLength: 4.0,
 			trailWidth: 1
-			trailChance: 1
+			trailChance: 0.5
+			trailInterval: 10
 			trailColor: ffffff
 
 			trailEffect: {
@@ -148,7 +149,9 @@ weapons: [
 			height: 9
 			keepVelocity: false
 		}
-		fragBullets: 1000
+		fragBullets: 360
+		fragRandomSpread: 0
+		fragSpread: 1
 		fragBullet: {
 			type: LiquidBulletType
 			damage: 22000
