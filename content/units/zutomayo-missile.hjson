@@ -95,8 +95,8 @@ weapons: [
 			}
 		]
 		}
-		intervalBullets: 360
-		intervalRandomSpread: 360
+		intervalBullets: 720
+		intervalSpread: 0.5
 		bulletInterval: 1
 		intervalBullet: {
       			type: BasicBulletType
@@ -105,13 +105,13 @@ weapons: [
 			colorTo: 00000010
 			damage: 22000
 			instantDisapear: false
-			speed: 40
-			lifetime: 600
-			trailLength: 22.0,
+			speed: 20
+			lifetime: 1200
+			trailLength: 10.0,
 			trailWidth: 5
 			trailChance: 1
 			trailInterval: 30
-			trailColor: ffffff
+			trailColor: ec7458aa
 			despawnEffect: scatheExplosion
 			collidesAir: false
 			collidesGround: false
@@ -131,10 +131,10 @@ weapons: [
 			damage: 22000
 			drag: 0.005
 			instantDisapear: false
-			velocityScaleRandMin: -0.1
-			velocityScaleRandMax: 1.5
+			velocityScaleRandMin: -0.05
+			velocityScaleRandMax: 0.8
 			lifetime: 400
-			lifeScaleRandMin: 0.5
+			lifeScaleRandMin: 0.7
 			collidesAir: false
 			collidesGround: false
 			collidesTiles: false
