@@ -3,7 +3,7 @@ type: missile
 controller: MissileAI
 template: MissileUnitType 
 lowAltitude: false
-speed: 1
+speed: 0
 rotateSpeed: 0
 lifetime: 40
 physics: false
@@ -69,10 +69,10 @@ targetable: false
 			height: 15
 			keepVelocity: false
 
-				"liquid": sap,
+				"liquid": slag,
 				"knockback": 2.8,
 				"puddles": 1,
-				"puddleLiquid": sap,
+				"puddleLiquid": slag,
 				"puddleAmount": 60,
 				"status": "melting",
 
@@ -97,10 +97,10 @@ targetable: false
 			keepVelocity: false
 
 
-				"liquid": sap,
+				"liquid": slag,
 				"knockback": 2.8,
 				"puddles": 1,
-				"puddleLiquid": sap,
+				"puddleLiquid": slag,
 				"puddleAmount": 50,
 				"status": "melting",
 
