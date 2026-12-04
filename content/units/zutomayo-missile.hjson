@@ -55,18 +55,6 @@ weapons: [
 		type: multiEffect
 		effects: [
 			{
-			type: ParticleEffect
-			particles: 1
-			length: 0
-			lifetime: 180
-			interp: circleOut
-			cone: 360
-			sizeFrom: 8000
-			sizeTo: 8000
-			colorFrom: ffffffaa
-			colorTo: ffffff11
-			}
-			{
 			type: ExplosionEffect
 			lifetime: 500
 			waveRad: 2400
@@ -130,7 +118,25 @@ weapons: [
 			damage: 22000
 			instantDisapear: false
 			speed: 120
-			lifetime: 10000
+			lifetime: 60
+
+			trailLength: 4.0,
+			trailWidth: 1
+			trailChance: 1
+			trailColor: ffffff
+
+			trailEffect: {
+				type: ParticleEffect
+				particles: 1
+				length: 0
+				lifetime: 120
+				interp: circleOut
+				cone: 360
+				sizeFrom: 1000
+				sizeTo: 1000
+				colorFrom: ffffffff
+				colorTo: ffffff00
+				}
 			despawnEffect: scatheExplosion
 			collidesAir: false
 			collidesGround: false
@@ -142,13 +148,68 @@ weapons: [
 			height: 9
 			keepVelocity: false
 		}
-		fragBullets: 3
+		fragBullets: 1000
 		fragBullet: {
-      			"type": "BasicBulletType",
-			"spawnUnit": "zutomayo-sub"
+			type: LiquidBulletType
+			damage: 22000
+			drag: 0.005
+			instantDisapear: false
+			velocityScaleRandMin: -0.1
+			velocityScaleRandMax: 1.5
+			lifetime: 200
+			lifeScaleRandMin: 0.5
+			collidesAir: false
+			collidesGround: false
+			collidesTiles: false
+			hittable: false
+			reflectable: false
+			absorbable: true
+			width: 15
+			height: 15
+			keepVelocity: false
+
+			"liquid": slag,
+			"knockback": 2.8,
+			"puddles": 1,
+			"puddleLiquid": slag,
+			"puddleAmount": 60,
+			"status": "melting",
+
+			intervalBullets: 2
+			intervalRandomSpread: 45
+			bulletInterval: 1
+			intervalBullet: {
+				type: LiquidBulletType
+				buildingDamageMultiplier: 0.75
+				damage: 33
+				instantDisapear: false
+				velocityScaleRandMin: -2
+				velocityScaleRandMax: 0.1
+				lifetime: 35
+				lifeScaleRandMin: 0.7
+				despawnEffect: none
+				hittable: false
+				reflectable: false
+				absorbable: true
+				width: 5
+				height: 5
+				keepVelocity: false
+
+
+				"liquid": slag,
+				"knockback": 2.8,
+				"puddles": 1,
+				"puddleLiquid": slag,
+				"puddleAmount": 50,
+				"status": "melting",
+
+				hitUnder: true
+
+
+				}
+			}
 		}
 	}
-}
 ]
 abilities: [
 	{
