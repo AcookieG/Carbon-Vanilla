@@ -148,15 +148,16 @@ weapons: [
 				keepVelocity: false
 				}
 		}
-		fragBullets: 720
+		fragBullets: 360
 		fragRandomSpread: 0
-		fragSpread: 0.5
+		fragSpread: 1
 		fragBullet: {
 			type: LiquidBulletType
 			damage: 0
-			drag: 0.01
-			speed: 3
+			drag: 0.007
 			instantDisapear: false
+			velocityScaleRandMin: -0.05
+			velocityScaleRandMax: 0.8
 			lifetime: 400
 			lifeScaleRandMin: 0.7
 			collidesAir: false
@@ -164,18 +165,10 @@ weapons: [
 			collidesTiles: false
 			hittable: false
 			reflectable: false
-			absorbable: false
+			absorbable: true
 			width: 15
 			height: 15
 			keepVelocity: false
-
-			trailLength: 40.0,
-			trailWidth: 8
-			trailChance: 0.5
-			trailInterval: 30
-			trailColor: ec7458aa
-			despawnEffect: none
-			hitEffect: none
 
 			"liquid": slag,
 			"puddleLiquid": slag,
@@ -191,6 +184,9 @@ weapons: [
 				instantDisapear: false
 				velocityScaleRandMin: -2
 				velocityScaleRandMax: 0.1
+				trailLength: 10.0,
+				trailWidth: 4
+				trailColor: ec7458aa
 				lifetime: 35
 				lifeScaleRandMin: 0.7
 				despawnEffect: none
