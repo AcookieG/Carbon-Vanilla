@@ -106,12 +106,12 @@ weapons: [
 			colorTo: 00000010
 			damage: 22000
 			instantDisapear: false
-			speed: 20
+			speed: 10
 			lifetime: 1200
 			trailLength: 10.0,
-			trailWidth: 5
+			trailWidth: 4
 			trailChance: 1
-			trailInterval: 30
+			trailInterval: 20
 			trailColor: ec7458aa
 			despawnEffect: scatheExplosion
 			collidesAir: false
