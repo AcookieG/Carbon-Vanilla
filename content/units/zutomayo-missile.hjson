@@ -38,8 +38,8 @@ weapons: [
 		hitSound: explosionBig
 		hitSoundVolume: 30
 		damage: 1
-		lifetime: 3
-		speed: 8
+		lifetime: 4
+		speed: 6
 		width: 20
 		height: 20
 		collidesAir: false
@@ -97,6 +97,7 @@ weapons: [
 		}
 		intervalBullets: 720
 		intervalSpread: 0.5
+		intervalRandomSpread: 0
 		bulletInterval: 1
 		intervalBullet: {
       			type: BasicBulletType
@@ -148,13 +149,14 @@ weapons: [
 			"liquid": slag,
 			"puddleLiquid": slag,
 
-			intervalBullets: 2
+			intervalBullets: 1
 			intervalRandomSpread: 45
 			bulletInterval: 1
 			intervalBullet: {
 				type: LiquidBulletType
 				buildingDamageMultiplier: 0.75
-				damage: 33
+				damage: 11
+				pierceArmor: true
 				instantDisapear: false
 				velocityScaleRandMin: -2
 				velocityScaleRandMax: 0.1
