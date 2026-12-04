@@ -155,7 +155,7 @@ weapons: [
 			type: LiquidBulletType
 			damage: 0
 			drag: 0.01
-			speed: 1
+			speed: 3
 			instantDisapear: false
 			lifetime: 400
 			lifeScaleRandMin: 0.7
