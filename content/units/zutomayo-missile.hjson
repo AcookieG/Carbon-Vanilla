@@ -108,10 +108,10 @@ weapons: [
 			instantDisapear: false
 			speed: 10
 			lifetime: 1200
-			trailLength: 10.0,
+			trailLength: 20.0,
 			trailWidth: 4
-			trailChance: 1
-			trailInterval: 20
+			trailChance: 0.5
+			trailInterval: 30
 			trailColor: ec7458aa
 			despawnEffect: scatheExplosion
 			collidesAir: false
@@ -155,7 +155,7 @@ weapons: [
 			intervalBullet: {
 				type: LiquidBulletType
 				buildingDamageMultiplier: 0.75
-				damage: 11
+				damage: 9
 				pierceArmor: true
 				instantDisapear: false
 				velocityScaleRandMin: -2
