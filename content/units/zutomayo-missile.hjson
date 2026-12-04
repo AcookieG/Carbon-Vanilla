@@ -93,18 +93,6 @@ weapons: [
 			sparks: 0
 			waveColor: ffffffff
 			}
-			{
-			type: ParticleEffect
-			particles: 1
-			length: 0
-			lifetime: 180
-			interp: circleOut
-			cone: 360
-			sizeFrom: 8000
-			sizeTo: 8000
-			colorFrom: ffffffff
-			colorTo: 00000000
-			}
 		]
 		}
 		intervalBullets: 360
@@ -117,10 +105,10 @@ weapons: [
 			colorTo: 00000010
 			damage: 22000
 			instantDisapear: false
-			speed: 80
-			lifetime: 80
+			speed: 40
+			lifetime: 600
 			trailLength: 22.0,
-			trailWidth: 4
+			trailWidth: 5
 			trailChance: 1
 			trailInterval: 30
 			trailColor: ffffff
@@ -145,7 +133,7 @@ weapons: [
 			instantDisapear: false
 			velocityScaleRandMin: -0.1
 			velocityScaleRandMax: 1.5
-			lifetime: 200
+			lifetime: 400
 			lifeScaleRandMin: 0.5
 			collidesAir: false
 			collidesGround: false
