@@ -156,9 +156,7 @@ weapons: [
 			damage: 0
 			drag: 0.007
 			instantDisapear: false
-			velocityScaleRandMin: -0.05
-			velocityScaleRandMax: 0.8
-			lifetime: 400
+			lifetime: 500
 			lifeScaleRandMin: 0.7
 			collidesAir: false
 			collidesGround: false
