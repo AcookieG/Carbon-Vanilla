@@ -112,6 +112,7 @@ weapons: [
 			trailInterval: 30
 			trailColor: ec7458aa
 			despawnEffect: none
+			hitEffect: none
 			collidesAir: false
 			collidesGround: false
 			collidesTiles: false
@@ -131,9 +132,9 @@ weapons: [
 				damage: 9999
 				instantDisapear: false
 				speed: 0
-				lifetime: 2
+				lifetime: 8
 				despawnEffect: none
-				hitEffect: scatheExplosion
+				hitEffect: none
 				collidesAir: false
 				collidesGround: false
 				collidesTiles: false
