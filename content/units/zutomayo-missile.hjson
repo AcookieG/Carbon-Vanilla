@@ -151,7 +151,7 @@ weapons: [
 
 			intervalBullets: 1
 			intervalRandomSpread: 45
-			bulletInterval: 1
+			bulletInterval: 2
 			intervalBullet: {
 				type: LiquidBulletType
 				buildingDamageMultiplier: 0.75
