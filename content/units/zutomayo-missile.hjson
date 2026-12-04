@@ -148,16 +148,15 @@ weapons: [
 				keepVelocity: false
 				}
 		}
-		fragBullets: 360
+		fragBullets: 720
 		fragRandomSpread: 0
-		fragSpread: 1
+		fragSpread: 0.5
 		fragBullet: {
 			type: LiquidBulletType
 			damage: 0
-			drag: 0.007
+			drag: 0.01
+			speed: 1
 			instantDisapear: false
-			velocityScaleRandMin: -0.05
-			velocityScaleRandMax: 0.8
 			lifetime: 400
 			lifeScaleRandMin: 0.7
 			collidesAir: false
@@ -165,7 +164,7 @@ weapons: [
 			collidesTiles: false
 			hittable: false
 			reflectable: false
-			absorbable: true
+			absorbable: false
 			width: 15
 			height: 15
 			keepVelocity: false
