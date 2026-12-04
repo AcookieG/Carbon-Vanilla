@@ -169,6 +169,14 @@ weapons: [
 			height: 15
 			keepVelocity: false
 
+			trailLength: 40.0,
+			trailWidth: 8
+			trailChance: 0.5
+			trailInterval: 30
+			trailColor: ec7458aa
+			despawnEffect: none
+			hitEffect: none
+
 			"liquid": slag,
 			"puddleLiquid": slag,
 
