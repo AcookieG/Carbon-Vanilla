@@ -37,9 +37,9 @@ weapons: [
 		instantDisappear: false
 		hitSound: explosionBig
 		hitSoundVolume: 30
-		damage: 1
-		lifetime: 4
-		speed: 6
+		damage: 0
+		lifetime: 2
+		speed: 12
 		width: 20
 		height: 20
 		collidesAir: false
@@ -95,17 +95,15 @@ weapons: [
 			}
 		]
 		}
-		intervalBullets: 720
-		intervalSpread: 0.5
+		intervalBullets: 1440
+		intervalSpread: 0.25
 		intervalRandomSpread: 0
 		bulletInterval: 1
 		intervalBullet: {
       			type: BasicBulletType
-			colorFrom: 00000010
-			colorMid: 00000010
-			colorTo: 00000010
-			damage: 22000
+			damage: 0
 			instantDisapear: false
+			sprite: clear
 			speed: 10
 			lifetime: 1200
 			trailLength: 20.0,
@@ -113,24 +111,49 @@ weapons: [
 			trailChance: 0.5
 			trailInterval: 30
 			trailColor: ec7458aa
-			despawnEffect: scatheExplosion
+			despawnEffect: none
 			collidesAir: false
 			collidesGround: false
 			collidesTiles: false
 			hittable: false
 			reflectable: false
-			absorbable: true
-			width: 9
-			height: 9
+			absorbable: false
+			width: 1
+			height: 1
 			keepVelocity: false
+
+			intervalBullets: 1
+			intervalRandomSpread: 0
+			bulletInterval: 10
+			intervalBullet: {
+				type: BasicBulletType
+				"sprite": "large-bomb"
+				damage: 9999
+				instantDisapear: false
+				speed: 0
+				lifetime: 8
+				despawnEffect: none
+				hitEffect: scatheExplosion
+				collidesAir: false
+				collidesGround: false
+				collidesTiles: false
+				hittable: false
+				reflectable: false
+				absorbable: true
+				width: 12
+				height: 12
+				shrinkX: 0.5
+				shrinkY: 0.5
+				keepVelocity: false
+				}
 		}
 		fragBullets: 360
 		fragRandomSpread: 0
 		fragSpread: 1
 		fragBullet: {
 			type: LiquidBulletType
-			damage: 22000
-			drag: 0.005
+			damage: 0
+			drag: 0.007
 			instantDisapear: false
 			velocityScaleRandMin: -0.05
 			velocityScaleRandMax: 0.8
