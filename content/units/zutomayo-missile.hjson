@@ -107,7 +107,7 @@ weapons: [
 			}
 		]
 		}
-		intervalBullets: 750
+		intervalBullets: 360
 		intervalRandomSpread: 360
 		bulletInterval: 1
 		intervalBullet: {
@@ -119,25 +119,11 @@ weapons: [
 			instantDisapear: false
 			speed: 80
 			lifetime: 80
-
-			trailLength: 4.0,
-			trailWidth: 1
-			trailChance: 0.5
-			trailInterval: 10
+			trailLength: 22.0,
+			trailWidth: 4
+			trailChance: 1
+			trailInterval: 30
 			trailColor: ffffff
-
-			trailEffect: {
-				type: ParticleEffect
-				particles: 1
-				length: 0
-				lifetime: 120
-				interp: circleOut
-				cone: 360
-				sizeFrom: 1000
-				sizeTo: 1000
-				colorFrom: ffffffff
-				colorTo: ffffff00
-				}
 			despawnEffect: scatheExplosion
 			collidesAir: false
 			collidesGround: false
