@@ -106,8 +106,8 @@ weapons: [
 			sprite: clear
 			speed: 10
 			lifetime: 1200
-			trailLength: 20.0,
-			trailWidth: 4
+			trailLength: 40.0,
+			trailWidth: 8
 			trailChance: 0.5
 			trailInterval: 30
 			trailColor: ec7458aa
@@ -124,7 +124,7 @@ weapons: [
 
 			intervalBullets: 1
 			intervalRandomSpread: 0
-			bulletInterval: 10
+			bulletInterval: 1
 			intervalBullet: {
 				type: BasicBulletType
 				"sprite": "large-bomb"
