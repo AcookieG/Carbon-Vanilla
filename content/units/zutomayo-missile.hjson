@@ -106,17 +106,18 @@ weapons: [
 			"puddleLiquid": slag,
 
 			intervalBullets: 1
-			intervalRandomSpread: 30
+			intervalRandomSpread: 0
 			bulletInterval: 2
 			intervalBullet: {
 				type: LiquidBulletType
-				buildingDamageMultiplier: 0.75
+				buildingDamageMultiplier: 0.6
+				"pierceBuilding": true
 				damage: 9
 				pierceArmor: true
-				velocityScaleRandMin: -4
+				velocityScaleRandMin: -3
 				velocityScaleRandMax: 0.1
 				trailLength: 10.0,
-				trailWidth: 4
+				trailWidth: 3
 				trailColor: ec7458aa
 				lifetime: 35
 				lifeScaleRandMin: 0.7
