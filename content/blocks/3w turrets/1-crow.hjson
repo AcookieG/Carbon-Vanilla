@@ -65,7 +65,7 @@
 		"type": "RegionPart",
 		"suffix": "-main",
 		"layerOffset": 0.001,
-		"outlineLayerOffset": -0.001,
+		"outlineLayerOffset": 0.001,
 		"moveY": 0,
 		"moveX": 0,
 		"mirror": false
@@ -76,7 +76,7 @@
 				colorTo: 6cb7f5
 				color: 6cb7f500
 				"blending": "additive",
-				"layerOffset": 0.003,
+				"layerOffset": 0.002,
 				"progress": {
 					"type": "warmup",
 					"op": "blend",
@@ -92,12 +92,12 @@
 				colorTo: ffffff00
 				color: c9926f
 				"blending": "additive",
-				"layerOffset": 0.003,
+				"layerOffset": 0.002,
 				"progress": {
 					"type": "warmup",
 					"op": "blend",
 					"other": "heat",
-					"amount": 0.5
+					"amount": 0.25
 					},
 				"outline": false,
 				"suffix": "-main-glow"
@@ -264,13 +264,6 @@
 				shootEffect: none
 				despawnEffect: none
 				hitEffect: none
-
-				"lightning": 1,
-				"lightningDamage": 8,
-				"lightningCone": 360,
-				"lightningLengthRand": 2,
-				"lightningLength": 3,
-				"lightningColor": 8ec8ff
 				}
 		},
 		"chip": {
