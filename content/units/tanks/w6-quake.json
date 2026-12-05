@@ -1,6 +1,6 @@
 {
 	"type": "tank",
-	"name": "Rumble"
+	"name": "Quake"
 	"description": "A large ground unit with treads for better movement. Mounted with a very large rifle, and flamethrower to melt down defenses.",
 	"rotateSpeed": 0.9,
 	"speed": 0.65,
