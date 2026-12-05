@@ -236,7 +236,7 @@
 			intervalBullet: {
 				type: LaserBulletType
 				damage: 0
-				length: 40
+				length: 30
 				width: 10
 				lightColor: 8ec8ff
 				colors: [
@@ -245,7 +245,7 @@
 					FFFFFF
 				]
 				speed: 0
-				lifetime: 30
+				lifetime: 10
 				shootEffect: none
 				despawnEffect: none
 				hitEffect: none
