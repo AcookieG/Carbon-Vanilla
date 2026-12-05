@@ -86,7 +86,7 @@
 				"amount": 0.25
 				},
 			"outline": false,
-			"suffix": "-heat"
+			"suffix": "-glow"
 				"mirror": false
 				},
 			]
@@ -114,83 +114,11 @@
 					"amount": 0.25
 				},
 				"outline": false,
-				"suffix": "-glow"
+				"suffix": "-heat"
 				"mirror": false
 				},
 			]
 		},
-{
-"type": "HaloPart",
-"y": 8,
-"radius": 4,
-"tri": true,
-"layer": -1,
-"haloRotation": -45,
-"shapeRotation": -90,
-"color": "8ec8ff",
-"haloRadius": 6,
-"haloRadiusTo": 6,
-"stroke": 0,
-"strokeTo": 2,
-"shapes": 1,
-"progress": "recoil"
-"triLengthTo": 18,
-"triLength": 0
-},
-{
-"type": "HaloPart",
-"y": 8,
-"radius": 4,
-"tri": true,
-"layer": -1,
-"haloRotation": 45,
-"shapeRotation": 90,
-"color": "8ec8ff",
-"haloRadius": 6,
-"haloRadiusTo": 6,
-"stroke": 0,
-"strokeTo": 2,
-"shapes": 1,
-"progress": "recoil"
-"triLengthTo": 18,
-"triLength": 0
-},
-{
-"type": "HaloPart",
-"y": 12,
-"radius": 4,
-"tri": true,
-"layer": -1,
-"haloRotation": -45,
-"shapeRotation": -90,
-"color": "8ec8ff",
-"haloRadius": 6,
-"haloRadiusTo": 6,
-"stroke": 0,
-"strokeTo": 2,
-"shapes": 1,
-"progress": "recoil"
-"triLengthTo": 15,
-"triLength": 0
-},
-{
-"type": "HaloPart",
-"y": 12,
-"radius": 4,
-"tri": true,
-"layer": -1,
-"haloRotation": 45,
-"shapeRotation": 90,
-"color": "8ec8ff",
-"haloRadius": 6,
-"haloRadiusTo": 6,
-"stroke": 0,
-"strokeTo": 2,
-"shapes": 1,
-"progress": "recoil"
-"triLengthTo": 15,
-"triLength": 0
-},
 {
 "type": "shapePart",
 "y": 0,
@@ -290,15 +218,15 @@
 			"trailWidth": 2.5
 			"trailLength": 40
 			intervalBullets: 4,
-			damage: 0
-			length: 40
-			width: 10
 			intervalRandomSpread: 0,
 			intervalSpread: 90,
-			intervalAngle: 45
+			intervalAngle: 0
 			bulletInterval: 3,
 			intervalBullet: {
 				type: LaserBulletType
+				damage: 0
+				length: 40
+				width: 10
 				lightColor: 8ec8ff
 				colors: [
 					377dbf
