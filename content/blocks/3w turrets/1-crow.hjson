@@ -65,7 +65,7 @@
 		"type": "RegionPart"
 		"layerOffset": 0.001,
 		"outlineLayerOffset": -0.001,
-		"suffix": "-glow",
+		"suffix": "-main-glow",
 		"moveY": 0,
 		"moveX": 0,
 		"moveRot": 0,
@@ -74,14 +74,25 @@
 		"color": "8ec8ff00",
 		"blending": "additive",
 		"layerOffset": 0.003,
-		"progress": {
-			"type": "warmup",
-			"op": "blend",
-			"other": "heat",
-			"amount": 0.25
-			},
+		"progress": "warmup"
 		"outline": false,
 		},
+		{
+		"type": "RegionPart"
+			"layerOffset": 0.001,
+			"outlineLayerOffset": -0.001,
+			"suffix": "-main-glow",
+			"moveY": 0,
+			"moveX": 0,
+			"moveRot": 0,
+			"mirror": true,
+			"colorTo": "8ec8ff",
+			"color": "8ec8ff00",
+			"blending": "additive",
+			"layerOffset": 0.003,
+			"progress": "recoil",
+			"outline": false,
+			},
 		{
 			"type": "RegionPart",
 			"suffix": "-rifle",
