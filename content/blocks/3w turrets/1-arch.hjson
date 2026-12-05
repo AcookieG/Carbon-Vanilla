@@ -8,7 +8,7 @@
 	reload: 40
 	shake: 3
 	recoil: 4
-	range: 400
+	range: 300
     inaccuracy: 10
 	ammoUseEffect: casing3Double
 	shootSound: explosionNavanax
@@ -255,7 +255,7 @@
 				colorFrom: 708d94
 				colorTo: ffffff00
 				}
-			lifetime: 40
+			lifetime: 30
 			speed: 10.1
 			collidesAir: true
 			collidesGround: true
@@ -295,7 +295,7 @@
         colorFrom: f3e979ff
         colorTo: ffffff00
       }
-			lifetime: 50
+			lifetime: 38
 			speed: 8
 			collidesAir: true
 			collidesGround: true
@@ -353,7 +353,7 @@
 					colorFrom: 626f9b
 					colorTo: ffffff00
 					}
-				lifetime: 40
+				lifetime: 30
 				speed: 10
 				collidesAir: true
 				collidesGround: true
