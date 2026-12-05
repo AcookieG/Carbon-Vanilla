@@ -25,7 +25,7 @@
   targetGround: true
 	ammoPerShot: 4
 	heatRequirement: 160
-	maxHeatEfficiency: 2
+	maxHeatEfficiency: 1.5
 	consumes: {
 		power: 12
 		coolant: {
