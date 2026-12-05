@@ -147,7 +147,7 @@ weapons: [
 			damage: 0
 			sprite: clear
 			speed: 10
-			lifetime: 2
+			lifetime: 1
 			despawnEffect: none
 			hitEffect: none
 			collidesAir: false
@@ -158,7 +158,7 @@ weapons: [
 			absorbable: false
 			keepVelocity: false
 
-			fragBullets: 1
+			fragBullets: 2
 			fragRandomSpread: 0
 			fragSpread: 0
 			fragBullet: {
@@ -186,8 +186,8 @@ weapons: [
 					damage: 0
 					sprite: clear
 					speed: 4
-					drag: 0.007
-					lifetime: 1200
+					drag: 0.004
+					lifetime: 600
 					trailLength: 40.0,
 					trailWidth: 8
 					trailColor: ec7458aa
@@ -210,9 +210,9 @@ weapons: [
 						type: BasicBulletType
 						damage: 0
 						sprite: clear
-						speed: 8
-						drag: 0.007
-						lifetime: 1200
+						speed: 9
+						drag: 0.001
+						lifetime: 600
 						trailLength: 40.0,
 						trailWidth: 8
 						trailColor: ec7458aa
