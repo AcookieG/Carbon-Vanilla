@@ -334,7 +334,7 @@
                 colorFrom: 6cb7f5ff
                 colorTo: ffffff00
             }
-			lifetime: 34
+			lifetime: 30
 			speed: 9
 			collidesAir: true
 			collidesGround: true
@@ -412,7 +412,7 @@
                 colorFrom: 768a9a
                 colorTo: ffffff00
             }
-			lifetime: 34
+			lifetime: 30
 			speed: 9
 			collidesAir: true
 			collidesGround: true
@@ -513,7 +513,7 @@
                 colorFrom: 626f9b
                 colorTo: ffffff00
             }
-			lifetime: 48
+			lifetime: 42
 			speed: 6
 			collidesAir: true
 			collidesGround: true
