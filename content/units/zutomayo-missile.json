@@ -38,7 +38,7 @@ weapons: [
 		hitSoundVolume: 30,
 		"damage": 0,
 		lifetime: 1,
-		"speed": 24,
+		"speed": 0,
 		"collidesAir": false,
 		"collidesGround": false,
 		"collidesTiles": false,
@@ -74,10 +74,10 @@ weapons: [
 
 			intervalBullets: 1,
 			intervalRandomSpread: 0,
-			bulletInterval: 2,
+			bulletInterval: 3,
 			intervalBullet: {
 				"type": LiquidBulletType,
-				buildingDamageMultiplier: 0.07,
+				buildingDamageMultiplier: 0.05,
 				"pierceBuilding": true,
 				"damage": 20,
 				pierceArmor: true,
@@ -170,9 +170,9 @@ weapons: [
 					"keepVelocity": false,
 				},
 
-				fragBullets: 720,
+				fragBullets: 360,
 				fragRandomSpread: 0,
-				fragSpread: 0.5,
+				fragSpread: 1,
 				fragDelay: 60,
 				fragBullet: {
 						"type": BasicBulletType,
