@@ -1,100 +1,100 @@
 {
-type: missile
-controller: MissileAI
-template: MissileUnitType
-logicControllable: true
-lowAltitude: false
-speed: 11
-rotateSpeed: 0.5
-lifetime: 1000
-physics: false
-flying: true
-hidden: false
-health: 540
-hitSize: 1
-engineLayer: 110
-missileAccelTime: 100
-engineOffset: 12
-engineSize: 3.5
-drawCell: false
-maxRange: 36
-trailLength: 3
-range: 36
-shootOnDeath: true
-targetable: false
+"type": "missile",
+controller: MissileAI,
+template: MissileUnitType,
+logicControllable: true,
+lowAltitude: false,
+"speed": 11,
+rotateSpeed: 0.5,
+lifetime: 1000,
+physics: false,
+flying: true,
+hidden: false,
+health: 540,
+hitSize: 1,
+engineLayer: 110,
+missileAccelTime: 100,
+engineOffset: 12,
+engineSize: 3.5,
+drawCell: false,
+maxRange: 36,
+trailLength: 3,
+range: 36,
+shootOnDeath: true,
+targetable: false,
 weapons: [
 	{
-	shootOnDeath: true
-	controllable: true
-	shootSound: explosionBig
-	shootCone: 360
-	rotate: true
-	mirror: false
+	shootOnDeath: true,
+	controllable: true,
+	shootSound: explosionBig,
+	shootCone: 360,
+	rotate: true,
+	mirror: false,
 	bullet: {
-		type: BasicBulletType
-		killShooter: true
-		instantDisappear: false
-		hitSound: explosionBig
-		hitSoundVolume: 30
-		damage: 0
-		lifetime: 1
-		speed: 24
-		collidesAir: false
-		collidesGround: false
-		collidesTiles: false
-		hittable: false
-		reflectable: false
-		absorbable: false
-		despawnShake: 60
-		shootEffect: none
-		keepVelocity: false
-		despawnEffect: none
-		intervalBullets: 720
-		intervalSpread: 0.5
-		intervalRandomSpread: 0
-		bulletInterval: 1
+		"type": BasicBulletType,
+		killShooter: true,
+		instantDisappear: false,
+		hitSound: explosionBig,
+		hitSoundVolume: 30,
+		"damage": 0,
+		lifetime: 1,
+		"speed": 24,
+		"collidesAir": false,
+		"collidesGround": false,
+		"collidesTiles": false,
+		"hittable": false,
+		"reflectable": false,
+		"absorbable": false,
+		despawnShake: 60,
+		shootEffect: none,
+		"keepVelocity": false,
+		despawnEffect: none,
+		intervalBullets: 720,
+		intervalSpread: 0.5,
+		intervalRandomSpread: 0,
+		bulletInterval: 1,
 		intervalBullet: {
-			type: LiquidBulletType
-			damage: 0
-			drag: 0.008
-			lifetime: 400
-			lifeScaleRandMin: 0.7
-			collidesAir: false
-			collidesGround: false
-			collidesTiles: false
-			hittable: false
-			reflectable: false
-			absorbable: false
-			keepVelocity: false
-			width: 15
-			height: 15
+			"type": LiquidBulletType,
+			"damage": 0,
+			drag: 0.008,
+			lifetime: 400,
+			lifeScaleRandMin: 0.7,
+			"collidesAir": false,
+			"collidesGround": false,
+			"collidesTiles": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			"keepVelocity": false,
+			"width": 15,
+			"height": 15,
 
 			"liquid": slag,
 			"puddleLiquid": slag,
 
-			intervalBullets: 1
-			intervalRandomSpread: 0
-			bulletInterval: 2
+			intervalBullets: 1,
+			intervalRandomSpread: 0,
+			bulletInterval: 2,
 			intervalBullet: {
-				type: LiquidBulletType
-				buildingDamageMultiplier: 0.07
-				"pierceBuilding": true
-				damage: 20
-				pierceArmor: true
-				velocityScaleRandMin: -3
-				velocityScaleRandMax: 0.1
+				"type": LiquidBulletType,
+				buildingDamageMultiplier: 0.07,
+				"pierceBuilding": true,
+				"damage": 20,
+				pierceArmor: true,
+				velocityScaleRandMin: -3,
+				velocityScaleRandMax: 0.1,
 				trailLength: 10.0,
-				trailWidth: 3
-				trailColor: ec7458aa
-				lifetime: 35
-				lifeScaleRandMin: 0.7
-				despawnEffect: none
-				hittable: false
-				reflectable: false
-				absorbable: true
-				keepVelocity: false
-				width: 5
-				height: 5
+				trailWidth: 3,
+				trailColor: ec7458aa,
+				lifetime: 35,
+				lifeScaleRandMin: 0.7,
+				despawnEffect: none,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": true,
+				"keepVelocity": false,
+				"width": 5,
+				"height": 5,
 
 				"liquid": slag,
 				"knockback": 2.8,
@@ -103,188 +103,188 @@ weapons: [
 				"puddleAmount": 50,
 				"status": "melting",
 
-				hitUnder: true
+				hitUnder: true,
 
-				}
-			}
-		fragBullets: 1
-		fragRandomSpread: 0
-		fragSpread: 0
+				},
+			},
+		fragBullets: 1,
+		fragRandomSpread: 0,
+		fragSpread: 0,
 		fragBullet: {
-			type: BasicBulletType
-			damage: 0
-			sprite: clear
-			speed: 0
-			lifetime: 1
-			despawnEffect: none
-			hitEffect: none
-			collidesAir: false
-			collidesGround: false
-			collidesTiles: false
-			hittable: false
-			reflectable: false
-			absorbable: false
-			keepVelocity: false
+			"type": BasicBulletType,
+			"damage": 0,
+			sprite: clear,
+			"speed": 0,
+			lifetime: 1,
+			despawnEffect: none,
+			hitEffect: none,
+			"collidesAir": false,
+			"collidesGround": false,
+			"collidesTiles": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			"keepVelocity": false,
 
-			fragBullets: 2
-			fragRandomSpread: 0
-			fragSpread: 0
+			fragBullets: 2,
+			fragRandomSpread: 0,
+			fragSpread: 0,
 			fragBullet: {
-				type: BasicBulletType
-				damage: 0
-				sprite: clear
-				speed: 0
-				lifetime: 1
-				despawnEffect: none
-				hitEffect: none
-				collidesAir: false
-				collidesGround: false
-				collidesTiles: false
-				hittable: false
-				reflectable: false
-				absorbable: false
-				keepVelocity: false
+				"type": BasicBulletType,
+				"damage": 0,
+				sprite: clear,
+				"speed": 0,
+				lifetime: 1,
+				despawnEffect: none,
+				hitEffect: none,
+				"collidesAir": false,
+				"collidesGround": false,
+				"collidesTiles": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				"keepVelocity": false,
 
-				intervalBullets: 720
-				intervalRandomSpread: 0
-				intervalSpread: 0.5
-				bulletInterval: 1
+				intervalBullets: 720,
+				intervalRandomSpread: 0,
+				intervalSpread: 0.5,
+				bulletInterval: 1,
 				intervalBullet: {
-					type: BasicBulletType
-					damage: 0
-					sprite: clear
-					speed: 4
-					drag: 0.005
-					lifetime: 500
+					"type": BasicBulletType,
+					"damage": 0,
+					sprite: clear,
+					"speed": 4,
+					drag: 0.005,
+					lifetime: 500,
 					trailLength: 40.0,
-					trailWidth: 8
-					trailColor: ec7458aa
-					despawnEffect: none
-					hitEffect: none
-					collidesAir: false
-					collidesGround: false
-					collidesTiles: false
-					hittable: false
-					reflectable: false
-					absorbable: false
-					keepVelocity: false
-				}
+					trailWidth: 8,
+					trailColor: ec7458aa,
+					despawnEffect: none,
+					hitEffect: none,
+					"collidesAir": false,
+					"collidesGround": false,
+					"collidesTiles": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					"keepVelocity": false,
+				},
 
-				fragBullets: 720
-				fragRandomSpread: 0
-				fragSpread: 0.5
-				fragDelay: 60
+				fragBullets: 720,
+				fragRandomSpread: 0,
+				fragSpread: 0.5,
+				fragDelay: 60,
 				fragBullet: {
-						type: BasicBulletType
-						damage: 0
-						sprite: clear
-						speed: 9
-						drag: 0.001
-						lifetime: 500
+						"type": BasicBulletType,
+						"damage": 0,
+						sprite: clear,
+						"speed": 9,
+						drag: 0.001,
+						lifetime: 500,
 						trailLength: 40.0,
-						trailWidth: 8
-						trailColor: ec7458aa
-						despawnEffect: none
-						hitEffect: none
-						collidesAir: false
-						collidesGround: false
-						collidesTiles: false
-						hittable: false
-						reflectable: false
-						absorbable: false
-						keepVelocity: false
-					}
-				}
-			intervalBullets: 1440
-			intervalRandomSpread: 0
-			intervalSpread: 0.25
-			bulletInterval: 1
+						trailWidth: 8,
+						trailColor: ec7458aa,
+						despawnEffect: none,
+						hitEffect: none,
+						"collidesAir": false,
+						"collidesGround": false,
+						"collidesTiles": false,
+						"hittable": false,
+						"reflectable": false,
+						"absorbable": false,
+						"keepVelocity": false,
+					},
+				},
+			intervalBullets: 1440,
+			intervalRandomSpread: 0,
+			intervalSpread: 0.25,
+			bulletInterval: 1,
 			intervalBullet: {
-				type: BasicBulletType
-				damage: 0
-				sprite: clear
-				speed: 10
-				lifetime: 500
+				"type": BasicBulletType,
+				"damage": 0,
+				sprite: clear,
+				"speed": 10,
+				lifetime: 500,
 				trailLength: 40.0,
-				trailWidth: 8
-				trailColor: ec7458aa
-				despawnEffect: none
-				hitEffect: none
-				collidesAir: false
-				collidesGround: false
-				collidesTiles: false
-				hittable: false
-				reflectable: false
-				absorbable: false
-				keepVelocity: false
+				trailWidth: 8,
+				trailColor: ec7458aa,
+				despawnEffect: none,
+				hitEffect: none,
+				"collidesAir": false,
+				"collidesGround": false,
+				"collidesTiles": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				"keepVelocity": false,
 
-				intervalBullets: 1
-				intervalRandomSpread: 0
-				bulletInterval: 1
+				intervalBullets: 1,
+				intervalRandomSpread: 0,
+				bulletInterval: 1,
 				intervalBullet: {
-					type: BasicBulletType
-					"sprite": "large-bomb"
-					damage: 9999
-					speed: 0
-					lifetime: 8
-					despawnEffect: none
-					hitEffect: none
-					collidesAir: false
-					collidesGround: false
-					collidesTiles: false
-					hittable: false
-					reflectable: false
-					absorbable: true
-					keepVelocity: false
-					width: 12
-					height: 12
-					shrinkX: 0.5
-					shrinkY: 0.5
-					}
-				}
-			}
-		}
-	}
-]
-abilities: [
+					"type": BasicBulletType,
+					"sprite": "large-bomb",
+					"damage": 9999,
+					"speed": 0,
+					lifetime: 8,
+					despawnEffect: none,
+					hitEffect: none,
+					"collidesAir": false,
+					"collidesGround": false,
+					"collidesTiles": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": true,
+					"keepVelocity": false,
+					"width": 12,
+					"height": 12,
+					"shrinkX": 0.5,
+					"shrinkY": 0.5,
+					},
+				},
+			},
+		},
+	},
+],
+"abilities": [
 	{
-	type: MoveEffectAbility
-	interval: 2
-	y: -20
-	rotateEffect: true
-	rotation: 180
-	effect: {
-	type: multiEffect
-	effects: [
+	"type": "MoveEffectAbility",
+	"interval": 2,
+	"y": -20,
+	"rotateEffect": true,
+	"rotation": 180,
+	"effect": {
+	"type": "multiEffect",
+	"effects": [
 		{
-		type: ParticleEffect
-		particles: 14
-		sizeFrom: 9
-		sizeTo: 0
-		length: 120
-		lifetime: 120
-		lightOpacity: 0
-		interp: circleOut
-		sizeInterp: pow5In
-		colorFrom: bf92f9
-		colorTo: 665c9f00
-		cone: 13
-		}
+		"type": "ParticleEffect",
+		"particles": 14,
+		"sizeFrom": 9,
+		"sizeTo": 0,
+		"length": 120,
+		"lifetime": 120,
+		"lightOpacity": 0,
+		"interp": "circleOut",
+		"sizeInterp": "pow5In",
+		"colorFrom": "bf92f9",
+		"colorTo": "665c9f00",
+		"cone": 13,
+		},
 		{
-		type: ParticleEffect
-		particles: 3
-		sizeFrom: 16
-		sizeTo: 6
-		length: 90
-		lifetime: 120
-		lightOpacity: 0
-		interp: circleOut
-		colorFrom: bbbbbbff
-		colorTo: 00000022
-		cone: 90
-		}
-	]
-	}
-	}
-]
-}
+		"type": "ParticleEffect",
+		"particles": 3,
+		"sizeFrom": 16,
+		"sizeTo": 6,
+		"length": 90,
+		"lifetime": 120,
+		"lightOpacity": 0,
+		"interp": "circleOut",
+		"colorFrom": "bbbbbbff",
+		"colorTo": "00000022",
+		"cone": 90,
+		},
+	],
+	},
+	},
+],
+},
