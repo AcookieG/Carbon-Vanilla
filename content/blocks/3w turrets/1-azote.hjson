@@ -122,8 +122,6 @@
                 colorTo: ffffff00
             }
 			lifetime: 32
-			 weaveMag: 3
-             weaveScale: 4
 			speed: 4
 			drag: -0.03
 			collidesAir: false
