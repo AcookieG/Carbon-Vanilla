@@ -112,7 +112,7 @@ weapons: [
 				type: LiquidBulletType
 				buildingDamageMultiplier: 0.6
 				"pierceBuilding": true
-				damage: 9
+				damage: 4
 				pierceArmor: true
 				velocityScaleRandMin: -3
 				velocityScaleRandMax: 0.1
