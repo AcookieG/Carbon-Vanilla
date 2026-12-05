@@ -58,7 +58,7 @@ weapons: [
 			"damage": 0,
 			drag: 0.008,
 			lifetime: 400,
-			lifeScaleRandMin: 0.7,
+			lifeScaleRandMin: 0.5,
 			"collidesAir": false,
 			"collidesGround": false,
 			"collidesTiles": false,
@@ -74,7 +74,7 @@ weapons: [
 
 			intervalBullets: 1,
 			intervalRandomSpread: 0,
-			bulletInterval: 4,
+			bulletInterval: 5,
 			intervalBullet: {
 				"type": LiquidBulletType,
 				unitDamageMultiplier: 5,
@@ -82,7 +82,7 @@ weapons: [
 				"damage": 1,
 				pierceArmor: true,
 				velocityScaleRandMin: -3,
-				velocityScaleRandMax: 0.1,
+				velocityScaleRandMax: 0.2,
 				trailLength: 10.0,
 				trailWidth: 3,
 				trailColor: ec7458aa,
