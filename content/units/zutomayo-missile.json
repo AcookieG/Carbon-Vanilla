@@ -74,12 +74,12 @@ weapons: [
 
 			intervalBullets: 1,
 			intervalRandomSpread: 0,
-			bulletInterval: 3,
+			bulletInterval: 4,
 			intervalBullet: {
 				"type": LiquidBulletType,
-				buildingDamageMultiplier: 0.05,
+				unitDamageMultiplier: 5,
 				"pierceBuilding": true,
-				"damage": 20,
+				"damage": 1,
 				pierceArmor: true,
 				velocityScaleRandMin: -3,
 				velocityScaleRandMax: 0.1,
