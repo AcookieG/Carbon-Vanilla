@@ -110,9 +110,9 @@ weapons: [
 			bulletInterval: 2
 			intervalBullet: {
 				type: LiquidBulletType
-				buildingDamageMultiplier: 0.6
+				buildingDamageMultiplier: 0.12
 				"pierceBuilding": true
-				damage: 4
+				damage: 20
 				pierceArmor: true
 				velocityScaleRandMin: -3
 				velocityScaleRandMax: 0.1
