@@ -48,40 +48,7 @@ weapons: [
 		despawnShake: 60
 		shootEffect: none
 		keepVelocity: false
-		despawnEffect: {
-		type: multiEffect
-		effects: [
-			{
-			type: ExplosionEffect
-			lifetime: 500
-			waveRad: 2400
-			waveLife: 360
-			waveStroke: 30
-			smokeColor: ec7458aa
-			smokeSize: 80
-			smokes: 100
-			smokeRad: 200
-			sparks: 50
-			sparkRad: 500
-			sparkStroke: 10
-			sparkLen: 15
-			}
-			{
-			type: ExplosionEffect
-			lifetime: 500
-			waveRad: 600
-			waveLife: 300
-			waveStroke: 3
-			smokes: 0
-			sparks: 50
-			sparkRad: 500
-			sparkStroke: 10
-			sparkLen: 15
-			sparkColor: ec7458aa
-			waveColor: ffffffff
-			}
-		]
-		}
+		despawnEffect: none
 		intervalBullets: 720
 		intervalSpread: 0.5
 		intervalRandomSpread: 0
@@ -89,8 +56,8 @@ weapons: [
 		intervalBullet: {
 			type: LiquidBulletType
 			damage: 0
-			drag: 0.007
-			lifetime: 500
+			drag: 0.008
+			lifetime: 400
 			lifeScaleRandMin: 0.7
 			collidesAir: false
 			collidesGround: false
@@ -147,7 +114,7 @@ weapons: [
 			type: BasicBulletType
 			damage: 0
 			sprite: clear
-			speed: 10
+			speed: 0
 			lifetime: 1
 			despawnEffect: none
 			hitEffect: none
@@ -166,8 +133,8 @@ weapons: [
 				type: BasicBulletType
 				damage: 0
 				sprite: clear
-				speed: 10
-				lifetime: 2
+				speed: 0
+				lifetime: 1
 				despawnEffect: none
 				hitEffect: none
 				collidesAir: false
@@ -187,8 +154,8 @@ weapons: [
 					damage: 0
 					sprite: clear
 					speed: 4
-					drag: 0.004
-					lifetime: 600
+					drag: 0.005
+					lifetime: 500
 					trailLength: 40.0,
 					trailWidth: 8
 					trailColor: ec7458aa
@@ -213,7 +180,7 @@ weapons: [
 						sprite: clear
 						speed: 9
 						drag: 0.001
-						lifetime: 600
+						lifetime: 500
 						trailLength: 40.0,
 						trailWidth: 8
 						trailColor: ec7458aa
@@ -237,7 +204,7 @@ weapons: [
 				damage: 0
 				sprite: clear
 				speed: 10
-				lifetime: 1200
+				lifetime: 500
 				trailLength: 40.0,
 				trailWidth: 8
 				trailColor: ec7458aa
