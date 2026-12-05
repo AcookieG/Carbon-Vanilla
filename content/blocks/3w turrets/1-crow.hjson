@@ -62,8 +62,7 @@
 	"type": "drawTurret",
 	"parts": [
 		{
-		"type": "RegionPart",
-		"under": true,
+		"type": "RegionPart"
 		"layerOffset": 0.001,
 		"outlineLayerOffset": -0.001,
 		"suffix": "",
@@ -94,6 +93,7 @@
 		{
 			"type": "RegionPart",
 			"suffix": "-rifle",
+			"under": true,
 			"layerOffset": 0.00,
 			"outlineLayerOffset": 0.00,
 			"moveY": -8,
@@ -217,7 +217,7 @@
 			"absorbable": false,
 			"trailColor": 8ec8ff
 			"trailWidth": 5
-			"trailLength": 80
+			"trailLength": 30
 			"trailEffect": {
 				"type": "WaveEffect"
 				"lifetime": 30
