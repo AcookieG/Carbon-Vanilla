@@ -64,8 +64,8 @@
 		{
 		"type": "RegionPart",
 		"under": true,
-		"layerOffset": 0.002,
-		"outlineLayerOffset": -0.002,
+		"layerOffset": 0.001,
+		"outlineLayerOffset": -0.001,
 		"suffix": "",
 		"moveY": 0,
 		"moveX": 0,
@@ -94,8 +94,8 @@
 		{
 			"type": "RegionPart",
 			"suffix": "-rifle",
-			"layerOffset": 0.001,
-			"outlineLayerOffset": -0.001,
+			"layerOffset": 0.00,
+			"outlineLayerOffset": 0.00,
 			"moveY": -8,
 			"moveX": 0,
 			"mirror": false
@@ -173,9 +173,8 @@
 			"type": "BasicBulletType",
 			"sprite": "missile-large",
 			"damage": 1200,
-			"width": 8,
+			"width": 15,
 			"height": 25,
-			"reloadMultiplier": 1
 			"smokeEffect": "shootBigSmoke"
 			"despawnEffect": {
 "type": "WaveEffect"
@@ -197,10 +196,10 @@
 "colorFrom": "377dbf",
 "colorTo": "8ec8ff"
 }			BackColor: 8ec8ff
-			"lifetime": 47,
-			"speed": 30,
+			"lifetime": 70,
+			"speed": 20,
 			"pierce": true,
-			"pierceCap": 70
+			"pierceCap": 40
 			"pierceBuilding": true
 			"buildingDamageMultiplier": 6
 			"hitAir": true
@@ -214,14 +213,26 @@
 			"lightningColor": 8ec8ff
 			"hitShake": 5,
 			"hittable": false
+			"reflectable": false,
+			"absorbable": false,
 			"trailColor": 8ec8ff
 			"trailWidth": 2.5
 			"trailLength": 40
+			"trailEffect": {
+				"type": "WaveEffect"
+				"lifetime": 30
+				"strokeFrom": 4
+				"sizeTo": 40
+				"colorFrom": "377dbf",
+				"colorTo": "8ec8ff"
+				}
+			"trailInterval": 1
+			"trailChance": 1
 			intervalBullets: 4,
 			intervalRandomSpread: 0,
 			intervalSpread: 90,
 			intervalAngle: 0
-			bulletInterval: 3,
+			bulletInterval: 1,
 			intervalBullet: {
 				type: LaserBulletType
 				damage: 0
@@ -238,6 +249,13 @@
 				shootEffect: none
 				despawnEffect: none
 				hitEffect: none
+
+				"lightning": 1,
+				"lightningDamage": 8,
+				"lightningCone": 360,
+				"lightningLengthRand": 2,
+				"lightningLength": 3,
+				"lightningColor": 8ec8ff
 				}
 		},
 		"chip": {
