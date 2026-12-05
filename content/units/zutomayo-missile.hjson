@@ -106,14 +106,14 @@ weapons: [
 			"puddleLiquid": slag,
 
 			intervalBullets: 1
-			intervalRandomSpread: 45
+			intervalRandomSpread: 30
 			bulletInterval: 2
 			intervalBullet: {
 				type: LiquidBulletType
 				buildingDamageMultiplier: 0.75
 				damage: 9
 				pierceArmor: true
-				velocityScaleRandMin: -2
+				velocityScaleRandMin: -4
 				velocityScaleRandMax: 0.1
 				trailLength: 10.0,
 				trailWidth: 4
