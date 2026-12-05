@@ -1,0 +1,254 @@
+{
+	"type": "tank",
+	"name": "Rumble"
+	"description": "A large ground unit with treads for better movement. Mounted with a very large rifle, and flamethrower to melt down defenses.",
+	"rotateSpeed": 0.9,
+	"speed": 0.65,
+	"flying": false,
+	"range": 220,
+	"drownTimeMultiplier": 8
+	"armor": 44,
+	"hitSize": 48,
+	"health": 49700,
+	"squareShape": true,
+	"treadPullOffset": 6,
+	"treadFrames": 18,
+	"treadRects": [
+		{
+		"x": 14,
+		"y": -65,
+		"width": 28,
+		"height": 130
+		}
+	],
+	"omniMovement": false,
+	"rotateMoveFirst": true,
+	"crushDamage": 1
+	"immunities": [
+		"blasted"
+	],
+	abilities: [
+        	{
+        	type: mindustry.entities.abilities.RepairFieldAbility
+			"healEffect": none,
+        	range: 1
+        	amount: 60
+        	reload: 90
+        	    }
+    	]
+	"weapons": [
+		{
+			"name": "quake-flame",
+			"restitution": 0.008,
+			"alternate": true,
+			"ignoreRotation": true,
+			"reload": 2,
+			"recoil": 0.1,
+			"rotationLimit": 361,
+			"inaccuracy": 8,
+			"shootSound": "shootFlame"
+			"rotate": true
+			"shootCone": 20,
+			"shake": 0
+			"x": 14
+			"y": -18
+			"shootY": 6
+			"mirror": false
+			"velocityRnd": 0.3,
+			"rotateSpeed": 6,
+			"bullet": {
+				"type": "BasicBulletType",
+				hitEffect: hitFlameSmall
+				backRegion: clear
+				frontRegion: clear
+				"shootEffect": "shootSmallFlame"
+				despawnEffect: none
+				"pierce": true,
+				"pierceCap": 4
+			"damage": 38,
+			"lifetime": 30
+			"speed": 6
+			"hitGround": true
+			"hitAir": true
+			makeFire: true
+			status:burning,
+statusDuration:180,
+
+trailColor:db401cff,
+trailChance:0.0,
+trailInterval:2,
+trailParam:2.0,
+trailLength:1.0,
+trailEffect: ballfire
+layer: 110
+			},
+		},		{
+			"name": "roll-gun",
+			"restitution": 0.008,
+			"alternate": true,
+			"ignoreRotation": true,
+			"reload": 15,
+			"recoil": 1,
+			"rotationLimit": 361,
+			"inaccuracy": 3,
+			"shootSound": "shootLancer"
+			"rotate": true
+			"shootCone": 20,
+			"shake": 0
+			"x": 14
+			"y": 16
+			"shootY": 8
+			"mirror": true
+			"shootEffect": "shootSmall"
+			"rotateSpeed": 6,
+			"bullet": {
+				"type": "BasicBulletType",
+				"speed": 7,
+				"damage": 44,
+				"lifetime": 31,
+				"width": 10,
+				"height": 15,
+				"smokeEffect": "shootSmallSmoke"
+					trailChance:1.0,
+					trailEffect:none,
+					trailInterval:1,
+					trailParam:1.0,
+					trailLength:5.0,
+layer: 110
+			},
+		},
+		{
+			"name": "quake-gun",
+			"restitution": 0.008,
+			"alternate": false,
+			"ignoreRotation": true,
+			"reload": 200,
+			"cooldownTime": 100,
+			"recoil": 10,
+			"rotationLimit": 361,
+			"velocityRnd": 0,
+			"ejectEffect": "casing4",
+			"inaccuracy": 3,
+			"shootSound": "explosionNavanax"
+			"rotate": true
+			"shootCone": 20,
+			"shake": 2
+			"x": 0
+			"y": 3
+			"shootY": 38.5
+			"mirror": false
+			"shootEffect": "shootBig"
+			"rotateSpeed": 1,
+			"shoot": {
+				"type": "ShootPattern",
+				"shots": 6
+				"spread": 0.5
+				"shotDelay": 6
+			}
+			"bullet": {
+				"type": "MissileBulletType",
+				"speed": 10,
+				"drawSize": 440,
+				"damage": 560,
+				"lifetime": 32,
+				"width": 16,
+				"height": 24,
+				"smokeEffect": "shootBigSmoke"
+				"pierce": true,
+				"pierceCap": 2
+				"pierceBuilding": true
+				"recoil": 1,
+
+				trailParam: 4,
+				trailColor: "f00000"
+				trailEffect: colorSpark
+				trailRotation: true
+				trailInterval: 1
+				trailChance: -1
+				trailWidth: 3
+				trailLength: 12
+layer: 110
+			},
+		},
+		{
+			"name": "quake-case",
+			"alternate": false,
+			"ignoreRotation": true,
+			"reload": 200,
+			"recoil": 3,
+			"rotationLimit": 361,
+			"ejectEffect": "none",
+			"inaccuracy": 3,
+			"shootSound": "largeCannon"
+			"rotate": true
+			"shootCone": 20,
+			"shake": 4.5
+			"x": 0
+			"y": 3
+			"shootY": 38.5
+			"mirror": false
+			"shootEffect": "shootBig"
+			"rotateSpeed": 1,
+			"restitution": 0.02,
+			"cooldownTime": 60,
+			"shoot": {
+				"type": "ShootPattern",
+				"shots": 6
+				"spread": 0.5
+				"shotDelay": 6
+			}
+			"bullet": {
+				"type": "BasicBulletType",
+				"speed": 10,
+				"damage": 0,
+				"instantDisappear": true,
+				"lifetime": 22,
+				"width": 1,
+				"height": 1,
+layer: 110
+				"smokeEffect": {
+					"type": "multiEffect",
+					"effects": [
+						{
+						"type": "ParticleEffect",
+						"particles": 8,
+						"length": 60,
+						"lifetime": 45,
+						"line": true,
+						"cone": 35,
+						"sizeFrom": 8,
+						"sizeTo": 1,
+						"colorFrom": "ffffffff",
+						"colorTo": "6e708000"
+						},
+						{
+						"type": "ParticleEffect",
+						"particles": 18,
+						"length": 60,
+						"lifetime": 45,
+						"interp": "circleOut",
+						"cone": 15,
+						"sizeFrom": 6,
+						"sizeTo": 1,
+						"colorFrom": "ffffa3ff",
+						"colorTo": "6e708000"
+						},
+					]
+				},
+			}
+		},
+	]
+	"research": {
+		"parent": "w5-rumble"
+		"requirements": [
+			{
+				"item": "titanium",
+				"amount": 200
+			},
+			{
+				"item": "graphite",
+				"amount": 200
+			},
+		]
+	}
+}
