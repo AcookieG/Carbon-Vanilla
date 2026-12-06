@@ -231,7 +231,7 @@
 "sizeTo": 1
 "colorFrom": "377dbf",
 "colorTo": "8ec8ff"
-}			BackColor: 8ec8ff
+}			backColor: 8ec8ff
 			"lifetime": 40,
 			"speed": 20,
 			"pierce": true,
@@ -302,7 +302,7 @@
 						"strokeFrom": 4
 						"sizeTo": 60
 						"colorFrom": "377dbf",
-						"colorTo": "8ec8ff"
+						"colorTo": "377dbf"
 						}
 					"smokeEffect": {
 						"type": "ParticleEffect"
@@ -314,13 +314,16 @@
 						"sizeFrom": 8
 						"sizeTo": 1
 						"colorFrom": "377dbf",
-						"colorTo": "8ec8ff"
-						}			BackColor: 8ec8ff
+						"colorTo": "377dbf"
+						}
+
+					backColor: 377dbf
 					"lifetime": 30,
 					"speed": 20,
 					"pierce": true,
 					"pierceCap": 40
 					"pierceBuilding": true
+					"buildingDamageMultiplier": 0.5
 					"hitAir": true
 					"drawSize": 400
 					"shrinkY": -1,
@@ -329,12 +332,12 @@
 					"lightningCone": 360,
 					"lightningLengthRand": 2,
 					"lightningLength": 5,
-					"lightningColor": 8ec8ff
+					"lightningColor": 377dbf
 					"hitShake": 5,
 					"hittable": false
 					"reflectable": false,
 					"absorbable": false,
-					"trailColor": 8ec8ff
+					"trailColor": 377dbf
 					"trailWidth": 5
 					"trailLength": 30
 					"trailEffect": {
@@ -343,7 +346,7 @@
 						"strokeFrom": 5
 						"sizeTo": 20
 						"colorFrom": "377dbf",
-						"colorTo": "8ec8ff"
+						"colorTo": "377dbf"
 						}
 					"trailInterval": 1
 					"trailChance": 1
@@ -357,11 +360,11 @@
 						damage: 0
 						length: 15
 						width: 10
-						lightColor: 8ec8ff
+						lightColor: 377dbf
 						colors: [
 							377dbf
+							377dbf
 							8ec8ff
-							FFFFFF
 							]
 						speed: 0
 						lifetime: 5
