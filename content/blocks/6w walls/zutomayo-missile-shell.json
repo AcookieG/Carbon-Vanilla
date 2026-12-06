@@ -1,7 +1,7 @@
 {
 	"name": "Nuclear Warhead",
 	"type": "Wall",
-	"health": 1000,
+	"health": 40,
 	"size": 3,
 	"requirements": [
 					  { "item": "chip", "amount": 30 },
@@ -13,6 +13,7 @@
 					  { "item": "metaglass", "amount": 110 }
 	],
 	"category": "defense",
+	"rebuildable": false
 	"research": "thorium-reactor",
 	"destroyBulletSameTeam": true
 	"destroyBullet": {
