@@ -77,7 +77,7 @@ weapons: [
 			bulletInterval: 5,
 			intervalBullet: {
 				"type": LiquidBulletType,
-				unitDamageMultiplier: 10,
+				unitDamageMultiplier: 20,
 				"pierceBuilding": true,
 				"damage": 0.5,
 				pierceArmor: true,
