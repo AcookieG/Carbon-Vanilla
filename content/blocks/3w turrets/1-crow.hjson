@@ -11,7 +11,8 @@
 	"recoil": 6,
 	"range": 1400,
 	"ammoUseEffect": "casing3Double",
-	"shootSound": "largeCannon",
+	"shootSound": "shootCorvus"
+	"chargeSound": "chargeCorvus"
 	"restitution": 0.01,
 	"cooldownTime": 180,
 	"minWarmup": 0.7
@@ -295,7 +296,7 @@
 					FFFFFF
 					]
 					"damage": 1200,
-					"width": 25,
+					"width": 40,
 					"length": 1400,
 					"smokeEffect": {
 						"type": "WaveEffect"
@@ -326,14 +327,7 @@
 						"colorTo": "8ec8ff"
 						}			BackColor: 8ec8ff
 					"lifetime": 70,
-					"buildingDamageMultiplier": 6
 					"drawSize": 100
-					"lightning": 8,
-					"lightningDamage": 0,
-					"lightningCone": 90,
-					"lightningLengthRand": 2,
-					"lightningLength": 6,
-					"lightningColor": 8ec8ff
 					"hitShake": 5,
 					"hittable": false
 					"reflectable": false,
@@ -346,8 +340,8 @@
 					intervalBullet: {
 						type: LaserBulletType
 						damage: 0
-						length: 40
-						width: 10
+						length: 60
+						width: 15
 						lightColor: 8ec8ff
 						colors: [
 						377dbf
@@ -355,7 +349,7 @@
 						FFFFFF
 						]
 						speed: 0
-						lifetime: 5
+						lifetime: 30
 						shootEffect: none
 						despawnEffect: none
 						hitEffect: none
