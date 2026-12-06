@@ -9,7 +9,7 @@
 	"maxAmmo": 128,
 	"shake": 15,
 	"recoil": 6,
-	"range": 1400,
+	"range": 1360,
 	"ammoUseEffect": "casing3Double",
 	"shootSound": "shootCorvus"
 	"chargeSound": "chargeCorvus"
@@ -183,7 +183,7 @@
 "shapes": 4,
 "triLengthTo": 6,
 "triLength": 0
- }
+}
 {
 "type": "HaloPart",
 "y": 0,
@@ -200,7 +200,38 @@
 "shapes": 4,
 "triLengthTo": 6,
 "triLength": 0
- }
+}
+{
+	"type": "HaloPart",
+	"y": 0,
+	"radius": 5,
+	"sides": 4,
+	"layer": 110,
+	"color": "8ec8ff",
+	"haloRotateSpeed": 1.7,
+	"shapeRotation": 45,
+	"haloRadius": 18,
+	"haloRadiusTo": 18,
+	"stroke": 0,
+	"strokeTo": 2,
+	"shapes": 4,
+}
+{
+	"type": "HaloPart",
+	"y": 0,
+	"radius": 5,
+	"sides": 4,
+	"layer": 110,
+	"color": "8ec8ff",
+	"haloRotateSpeed": 1.7,
+	"shapeRotation": 35,
+	"haloRotation": 10
+	"haloRadius": 16,
+	"haloRadiusTo": 16,
+	"stroke": 0,
+	"strokeTo": 2,
+	"shapes": 4,
+}
 	]
 	},
 	"ammoPerShot": 60,
@@ -384,7 +415,7 @@
 					]
 					"damage": 1200,
 					"width": 40,
-					"length": 1400,
+					"length": 1360,
 					"smokeEffect": {
 						"type": "WaveEffect"
 						"lifetime": 30
