@@ -14,6 +14,7 @@
 	],
 	"category": "defense",
 	"research": "thorium-reactor",
+	"destroyBulletSameTeam": true
 	"destroyBullet": {
 		"type": BasicBulletType,
 		killShooter: true,
@@ -224,10 +225,8 @@
 					"height": 12,
 					"shrinkX": 0.5,
 					"shrinkY": 0.5,
-					},
-				},
-			},
-		},
+				}
+			}
+		}
 	}
-	"destroyBulletSameTeam": true
 }
