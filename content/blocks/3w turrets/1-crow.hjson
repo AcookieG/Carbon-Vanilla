@@ -1,6 +1,6 @@
 {
 	"name": "Atlas",
-	"description": "An extremely precise long-range turret. This is why a group of Crows is called a murder. Has anti-material, anti-personel and airstrike capabilities.",
+	"description": "An extremely precise long-range turret. Someone lost their sword of light :D.",
 	"type": "ItemTurret",
 	"squareSprite": false,
 	"health": 5300,
@@ -288,10 +288,23 @@
 		},
 				"phase-fabric": {
 					"type": "LaserBulletType",
+					lightColor: 8ec8ff
+					colors: [
+					377dbf
+					8ec8ff
+					FFFFFF
+					]
 					"damage": 1200,
-					"width": 15,
+					"width": 25,
 					"length": 1400,
-					"smokeEffect": "shootBigSmoke"
+					"smokeEffect": {
+						"type": "WaveEffect"
+						"lifetime": 30
+						"strokeFrom": 5
+						"sizeTo": 40
+						"colorFrom": "377dbf",
+						"colorTo": "8ec8ff"
+						}
 					"despawnEffect": {
 						"type": "WaveEffect"
 						"lifetime": 10
@@ -325,22 +338,11 @@
 					"hittable": false
 					"reflectable": false,
 					"absorbable": false,
-					"trailColor": 8ec8ff
-					"trailEffect": {
-						"type": "WaveEffect"
-						"lifetime": 30
-						"strokeFrom": 5
-						"sizeTo": 40
-						"colorFrom": "377dbf",
-						"colorTo": "8ec8ff"
-						}
-					"trailInterval": 4
-					"trailChance": 1
 					intervalBullets: 4,
 					intervalRandomSpread: 0,
 					intervalSpread: 90,
 					intervalAngle: 0
-					bulletInterval: 4,
+					bulletInterval: 100,
 					intervalBullet: {
 						type: LaserBulletType
 						damage: 0
@@ -348,10 +350,10 @@
 						width: 10
 						lightColor: 8ec8ff
 						colors: [
-			   377dbf
-			   8ec8ff
-			   FFFFFF
-			   ]
+						377dbf
+						8ec8ff
+						FFFFFF
+						]
 						speed: 0
 						lifetime: 5
 						shootEffect: none
