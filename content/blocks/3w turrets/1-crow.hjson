@@ -417,7 +417,7 @@
 					 "absorbable": false,
 					 intervalBullets: 30,
 					 intervalRandomSpread: 0,
-					 intervalSpread: 6,
+					 intervalSpread: 8,
 					 intervalAngle: 180
 					 bulletInterval: 1,
 					 intervalBullet: {
