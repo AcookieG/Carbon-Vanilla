@@ -33,6 +33,7 @@ weapons: [
 	bullet: {
 		type: BasicBulletType
 	},
+	}
 ],
 "abilities": [
 	{
