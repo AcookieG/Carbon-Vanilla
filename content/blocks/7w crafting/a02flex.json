@@ -4,7 +4,7 @@
 	"type": "GenericCrafter"
 	"size": 3,
 	"health": 290,
-	"itemCapacity": 96,
+	"itemCapacity": 20,
 	"liquidCapacity": 30,
 	"hasLiquids": true,
 	"hasPower": true,
@@ -46,7 +46,7 @@
 		]
 		"items": {
 			"items": [
-	{ "item": "carbon-fiber", "amount": 48 },
+	{ "item": "carbon-fiber", "amount": 8 },
 			]
 		},
 	},
@@ -62,8 +62,8 @@
 	"idleSound": "techloop",
 	"outputItem": {
 		"item": "flex-joint",
-		"amount": 6
+		"amount": 1
 	},
-	"craftTime": 720,
+	"craftTime": 180,
 	"squareSprite": false,
 }
