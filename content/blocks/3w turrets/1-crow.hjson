@@ -84,7 +84,7 @@
 					"amount": 0.5
 					},
 				"outline": false,
-				"suffix": "-main-heat3"
+				"suffix": "-main-blur"
 				"mirror": false
 					},
 					{
@@ -100,7 +100,7 @@
 					"amount": 0.25
 					},
 				"outline": false,
-				"suffix": "-main-heat2"
+				"suffix": "-main-blur2"
 			"mirror": false
 			},
 			]
@@ -110,8 +110,8 @@
 		"suffix": "-wing",
 		"layerOffset": 0.002,
 		"outlineLayerOffset": -0.002,
-		"moveY": 0,
-		"moveX": 8,
+		"moveY": 8,
+		"moveX": 0,
 		"mirror": false
 		"progress": "warmup"
 		"children": [
