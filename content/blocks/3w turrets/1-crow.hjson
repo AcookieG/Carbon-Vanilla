@@ -400,7 +400,8 @@
 						"sizeTo": 1
 						"colorFrom": "377dbf",
 						"colorTo": "8ec8ff"
-						}			BackColor: 8ec8ff
+						}
+					BackColor: 8ec8ff
 					"lifetime": 70,
 					"drawSize": 100
 					"hitShake": 5,
@@ -449,6 +450,9 @@
 					 bulletInterval: 1,
 					 intervalBullet: {
 						type: BasicBulletType,
+						"smokeEffect": none
+						"despawnEffect": none
+						"smokeEffect": none
 						"sprite": "missile-large",
 						"drawSize": 200
 						"width": 15,
@@ -458,7 +462,7 @@
 						"keepVelocity": false,
 						damage: 15,
 						lifetime: 5
-						speed: 8
+						speed: 10
 						hitAir: true
 						lightning: 3
 						lightningDamage: 15
