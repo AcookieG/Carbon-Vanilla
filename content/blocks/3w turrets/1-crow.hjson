@@ -445,7 +445,7 @@
 					 intervalBullets: 15,
 					 intervalRandomSpread: 0,
 					 intervalSpread: 2,
-					 intervalAngle: 180
+					 intervalAngle: 0
 					 bulletInterval: 1,
 					 intervalBullet: {
 						type: BasicBulletType,
@@ -457,8 +457,8 @@
 						backColor: 626f9b
 						despawnHit: true,
 						damage: 15,
-						lifetime: 15
-						speed: 6
+						lifetime: 5
+						speed: 8
 						hitAir: true
 						lightning: 3
 						lightningDamage: 15
