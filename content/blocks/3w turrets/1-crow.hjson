@@ -6,7 +6,7 @@
 	"health": 5300,
 	"size": 4,
 	"reload": 480,
-	"maxAmmo": 128,
+	"maxAmmo": 200,
 	"shake": 15,
 	"recoil": 6,
 	"range": 1360,
@@ -251,7 +251,7 @@
 }
 	]
 	},
-	"ammoPerShot": 60,
+	"ammoPerShot": 80,
 	"ammoTypes": {
 		"flex-joint": {
 			"type": "BasicBulletType",
@@ -434,7 +434,7 @@
 						speed: 10
 						hitAir: true
 						lightning: 1
-						lightningDamage: 60
+						lightningDamage: 50
 						lightningCone: 0
 						lightningLengthRand: 3
 						lightningLength: 4
