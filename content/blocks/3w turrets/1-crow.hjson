@@ -28,35 +28,7 @@
 		}
 	},
 	"coolantMultiplier": 0.3
-	"shootEffect": {
-"type": "multiEffect",
-"effects": [
-{
-"type": "ParticleEffect",
-"particles": 10,
-"length": 70,
-"lifetime": 55,
-"line": true,
-"cone": 13,
-"sizeFrom": 10,
-"sizeTo": 1,
-"colorFrom": "377dbf",
-"colorTo": "8ec8ff"
-},
-{
-"type": "ParticleEffect",
-"particles": 33,
-"length": 800,
-"lifetime": 50,
-"interp": "circleOut",
-"cone": 2,
-"sizeFrom": 7,
-"sizeTo": 1,
-"colorFrom": "377dbf",
-"colorTo": "8ec8ff"
-},
-]
-}
+	"shootEffect": none
 	"drawer": {
 	"type": "drawTurret",
 	"parts": [
