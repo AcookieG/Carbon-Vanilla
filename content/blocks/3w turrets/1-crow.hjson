@@ -9,7 +9,7 @@
 	"maxAmmo": 200,
 	"shake": 15,
 	"recoil": 6,
-	"range": 680,
+	"range": 1000,
 	"ammoUseEffect": "casing3Double",
 	"shootSound": "shootCorvus"
 	"chargeSound": "chargeCorvus"
@@ -280,7 +280,7 @@
 "colorFrom": "377dbf",
 "colorTo": "8ec8ff"
 }			backColor: 8ec8ff
-			"lifetime": 35,
+			"lifetime": 50,
 			"speed": 20,
 			"pierce": true,
 			"pierceCap": 40
@@ -344,7 +344,7 @@
 					]
 					"damage": 1200,
 					"width": 40,
-					"length": 680,
+					"length": 1000,
 					"smokeEffect": {
 						"type": "WaveEffect"
 						"lifetime": 30
@@ -407,7 +407,7 @@
 					 "type": "BasicBulletType",
 					 "sprite": "clear",
 					 "damage": 0,
-					 "lifetime": 35,
+					 "lifetime": 50,
 					 "speed": 20,
 					 "collidesAir": false,
 					 "collidesGround": false,
