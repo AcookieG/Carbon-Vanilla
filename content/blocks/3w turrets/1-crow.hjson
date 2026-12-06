@@ -213,8 +213,8 @@
 	"haloRotateSpeed": 0,
 	"shapeRotateSpeed": 0,
 	"shapeRotation": 45,
-	"haloRadius": 18,
-	"haloRadiusTo": 18,
+	"haloRadius": 20,
+	"haloRadiusTo": 20,
 	"stroke": 0,
 	"strokeTo": 1,
 	"shapes": 4,
@@ -232,8 +232,8 @@
 	"shapeRotateSpeed": 0,
 	"shapeRotation": 35,
 	"haloRotation": 10
-	"haloRadius": 15,
-	"haloRadiusTo": 15,
+	"haloRadius": 17,
+	"haloRadiusTo": 17,
 	"stroke": 0,
 	"strokeTo": 1,
 	"shapes": 4,
@@ -249,10 +249,10 @@
 	"hollow": true,
 	"haloRotateSpeed": 0,
 	"shapeRotateSpeed": 0,
-	"shapeRotation": 55,
-	"haloRotation": -10
-	"haloRadius": 15,
-	"haloRadiusTo": 15,
+	"shapeRotation": 65,
+	"haloRotation": -20
+	"haloRadius": 17,
+	"haloRadiusTo": 17,
 	"stroke": 0,
 	"strokeTo": 0.5,
 	"shapes": 4,
@@ -268,8 +268,8 @@
 	"hollow": true,
 	"haloRotateSpeed": 0,
 	"shapeRotateSpeed": 0,
-	"shapeRotation": 35,
-	"haloRotation": 10
+	"shapeRotation": 25,
+	"haloRotation": 20
 	"haloRadius": 18,
 	"haloRadiusTo": 18,
 	"stroke": 0,
