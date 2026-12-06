@@ -443,9 +443,9 @@
 					 "hittable": false,
 					 "reflectable": false,
 					 "absorbable": false,
-					 intervalBullets: 10,
+					 intervalBullets: 15,
 					 intervalRandomSpread: 0,
-					 intervalSpread: 18,
+					 intervalSpread: 12,
 					 intervalAngle: 180
 					 bulletInterval: 1,
 					 intervalBullet: {
@@ -462,7 +462,7 @@
 						speed: 10
 						hitAir: true
 						lightning: 1
-						lightningDamage: 40
+						lightningDamage: 80
 						lightningCone: 0
 						lightningLengthRand: 3
 						lightningLength: 4
