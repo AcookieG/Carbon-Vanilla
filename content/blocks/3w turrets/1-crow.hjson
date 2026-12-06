@@ -434,7 +434,7 @@
 						speed: 10
 						hitAir: true
 						lightning: 1
-						lightningDamage: 80
+						lightningDamage: 60
 						lightningCone: 0
 						lightningLengthRand: 3
 						lightningLength: 4
