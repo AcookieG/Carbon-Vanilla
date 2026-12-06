@@ -1,0 +1,23 @@
+{
+	"name": "Nuclear Warhead",
+	"type": "Wall",
+	"health": 1000,
+	"size": 3,
+	"requirements": [
+					  { "item": "chip", "amount": 30 },
+					  { "item": "circuit", "amount": 50 },
+					  { "item": "phase-decay", "amount": 120 },
+					  { "item": "surge-alloy", "amount": 100 },
+					  { "item": "flex-joint", "amount": 150 },
+					  { "item": "plastanium", "amount": 220 },
+					  { "item": "metaglass", "amount": 110 }
+	],
+	"category": "defense",
+	"research": "thorium-reactor",
+	"destroyBullet": {
+		"type": "BasicBulletType",
+		"spawnUnit": "zutomayo-missile"
+		}
+	}
+	"destroyBulletSameTeam": true
+}

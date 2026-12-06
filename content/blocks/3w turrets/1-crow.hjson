@@ -355,10 +355,6 @@
 						hitEffect: none
 						}
 		},
-		"chip": {
-			"type": "BasicBulletType",
-			"spawnUnit": "zutomayo-missile"
-		}
 	},
 	"requirements": [
 		{ "item": "chip", "amount": 95 },
@@ -367,7 +363,7 @@
 		{ "item": "surge-alloy", "amount": 410 },
 		{ "item": "flex-joint", "amount": 350 },
 		{ "item": "plastanium", "amount": 1210 }, 
-		{ "item": "metaglass", "amount": 11000 }
+		{ "item": "metaglass", "amount": 1100 }
 	],
 	"category": "turret",
 	"research": "z1raptor"
