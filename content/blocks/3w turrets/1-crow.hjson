@@ -64,8 +64,8 @@
 		{
 		"type": "RegionPart",
 		"suffix": "-main",
-		"layerOffset": 0.001,
-		"outlineLayerOffset": 0.001,
+		"layerOffset": 0.003,
+		"outlineLayerOffset": -0.003,
 		"moveY": 0,
 		"moveX": 0,
 		"mirror": false
@@ -76,7 +76,7 @@
 				colorTo: 6cb7f5
 				color: 6cb7f500
 				"blending": "additive",
-				"layerOffset": 0.002,
+				"layerOffset": 0.003,
 				"progress": {
 					"type": "warmup",
 					"op": "blend",
@@ -84,7 +84,7 @@
 					"amount": 0.5
 					},
 				"outline": false,
-				"suffix": "-main-heat"
+				"suffix": "-main-heat3"
 				"mirror": false
 					},
 					{
@@ -92,7 +92,7 @@
 				colorTo: ffffff00
 				color: c9926f
 				"blending": "additive",
-				"layerOffset": 0.002,
+				"layerOffset": 0.003,
 				"progress": {
 					"type": "warmup",
 					"op": "blend",
@@ -105,12 +105,32 @@
 			},
 			]
 		},
+				{
+		"type": "RegionPart",
+		"suffix": "-wing",
+		"layerOffset": 0.002,
+		"outlineLayerOffset": -0.002,
+		"moveY": 0,
+		"moveX": 8,
+		"mirror": false
+		"progress": "warmup"
+		"children": [
+			{
+				"type": "RegionPart",
+				"layerOffset": 0.002,
+				"progress": "recoil",
+				"outlineLayerOffset": -0.002,
+				"suffix": "-wing2"
+				"mirror": false
+				},
+			]
+		},
 		{
 			"type": "RegionPart",
 			"suffix": "-rifle",
 			"under": true,
 			"layerOffset": 0.00,
-			"outlineLayerOffset": 0.00,
+			"outlineLayerOffset": -0.00,
 			"moveY": -8,
 			"moveX": 0,
 			"mirror": false
@@ -121,7 +141,7 @@
 				colorTo: 6cb7f5
 				color: 6cb7f500
 				"blending": "additive",
-				"layerOffset": 0.003,
+				"layerOffset": 0.001,
 				"progress": {
 					"type": "warmup",
 					"op": "blend",
