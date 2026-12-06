@@ -20,8 +20,6 @@
 	"shootCone": 0.01,
 	"rotateSpeed": 0.45,
 	"hasPower": true
-	heatRequirement: 500
-	maxHeatEfficiency: 2
 	"consumes": {
 		"power": 26
 		"coolant": {
@@ -287,6 +285,79 @@
 				despawnEffect: none
 				hitEffect: none
 				}
+		},
+				"phase-fabric": {
+					"type": "LaserBulletType",
+					"damage": 1200,
+					"width": 15,
+					"length": 1400,
+					"smokeEffect": "shootBigSmoke"
+					"despawnEffect": {
+						"type": "WaveEffect"
+						"lifetime": 10
+						"strokeFrom": 4
+						"sizeTo": 60
+						"colorFrom": "377dbf",
+						"colorTo": "8ec8ff"
+						}
+					"smokeEffect": {
+						"type": "ParticleEffect"
+						"particles": 3
+						"length": -60
+						"lifetime": 80
+						"interp": circleOut
+						"cone": 20
+						"sizeFrom": 8
+						"sizeTo": 1
+						"colorFrom": "377dbf",
+						"colorTo": "8ec8ff"
+						}			BackColor: 8ec8ff
+					"lifetime": 70,
+					"buildingDamageMultiplier": 6
+					"drawSize": 100
+					"lightning": 8,
+					"lightningDamage": 0,
+					"lightningCone": 90,
+					"lightningLengthRand": 2,
+					"lightningLength": 6,
+					"lightningColor": 8ec8ff
+					"hitShake": 5,
+					"hittable": false
+					"reflectable": false,
+					"absorbable": false,
+					"trailColor": 8ec8ff
+					"trailEffect": {
+						"type": "WaveEffect"
+						"lifetime": 30
+						"strokeFrom": 5
+						"sizeTo": 40
+						"colorFrom": "377dbf",
+						"colorTo": "8ec8ff"
+						}
+					"trailInterval": 4
+					"trailChance": 1
+					intervalBullets: 4,
+					intervalRandomSpread: 0,
+					intervalSpread: 90,
+					intervalAngle: 0
+					bulletInterval: 4,
+					intervalBullet: {
+						type: LaserBulletType
+						damage: 0
+						length: 40
+						width: 10
+						lightColor: 8ec8ff
+						colors: [
+			   377dbf
+			   8ec8ff
+			   FFFFFF
+			   ]
+						speed: 0
+						lifetime: 5
+						shootEffect: none
+						despawnEffect: none
+						hitEffect: none
+						}
 		},
 		"chip": {
 			"type": "BasicBulletType",
