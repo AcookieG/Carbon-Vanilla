@@ -308,11 +308,11 @@
 "colorFrom": "377dbf",
 "colorTo": "8ec8ff"
 }			backColor: 8ec8ff
-			"lifetime": 40,
+			"lifetime": 70,
 			"speed": 20,
 			"pierce": true,
 			"pierceCap": 40
-			"pierceBuilding": false
+			"pierceBuilding": true
 			"hitAir": true
 			"drawSize": 400
 			"shrinkY": -1,
@@ -360,94 +360,6 @@
 				shootEffect: none
 				despawnEffect: none
 				hitEffect: none
-				}
-				fragBullets: 5,
-				fragRandomSpread: 1,
-				fragSpread: 5,
-				fragVelocityMin: 0.9
-				fragBullet: {
-					"type": "BasicBulletType",
-					"sprite": "missile-large",
-					"damage": 650,
-					"width": 15,
-					"height": 25,
-					"smokeEffect": "shootBigSmoke"
-					"despawnEffect": {
-						"type": "WaveEffect"
-						"lifetime": 10
-						"strokeFrom": 4
-						"sizeTo": 60
-						"colorFrom": "377dbf",
-						"colorTo": "377dbf"
-						}
-					"smokeEffect": {
-						"type": "ParticleEffect"
-						"particles": 3
-						"length": -60
-						"lifetime": 80
-						"interp": circleOut
-						"cone": 20
-						"sizeFrom": 8
-						"sizeTo": 1
-						"colorFrom": "377dbf",
-						"colorTo": "377dbf"
-						}
-
-					backColor: 377dbf
-					"lifetime": 30,
-					"speed": 20,
-					"pierce": true,
-					"pierceCap": 40
-					"pierceBuilding": true
-					"buildingDamageMultiplier": 0.5
-					"hitAir": true
-					"drawSize": 400
-					"shrinkY": -1,
-					"lightning": 2,
-					"lightningDamage": 24,
-					"lightningCone": 360,
-					"lightningLengthRand": 2,
-					"lightningLength": 5,
-					"lightningColor": 377dbf
-					"hitShake": 5,
-					"hittable": false
-					"reflectable": false,
-					"absorbable": false,
-					"trailColor": 377dbf
-					"trailWidth": 5
-					"trailLength": 30
-					"trailEffect": {
-						"type": "WaveEffect"
-						"lifetime": 20
-						"strokeFrom": 5
-						"sizeTo": 20
-						"colorFrom": "377dbf",
-						"colorTo": "377dbf"
-						}
-					"trailInterval": 1
-					"trailChance": 1
-					intervalBullets: 4,
-					intervalRandomSpread: 0,
-					intervalSpread: 90,
-					intervalAngle: 0
-					bulletInterval: 1,
-					intervalBullet: {
-						type: LaserBulletType
-						damage: 0
-						length: 15
-						width: 10
-						lightColor: 377dbf
-						colors: [
-							377dbf
-							377dbf
-							8ec8ff
-							]
-						speed: 0
-						lifetime: 5
-						shootEffect: none
-						despawnEffect: none
-						hitEffect: none
-					}
 				}
 		},
 				"phase-fabric": {
@@ -516,8 +428,43 @@
 						shootEffect: none
 						despawnEffect: none
 						hitEffect: none
-						}
+			}
 		},
+						"shell": {
+					 "type": "BasicBulletType",
+					 "sprite": "clear",
+					 "damage": 0,
+					 "lifetime": 70,
+					 "speed": 20,
+					 "collidesAir": false,
+					 "collidesGround": false,
+					 "collidesTiles": false,
+					 "hittable": false,
+					 "reflectable": false,
+					 "absorbable": false,
+					 intervalBullets: 4,
+					 intervalRandomSpread: 0,
+					 intervalSpread: 45,
+					 intervalAngle: 180
+					 bulletInterval: 1,
+					 intervalBullet: {
+						type: BasicBulletType,
+						backColor: 626f9b
+						despawnHit: true,
+						damage: 30,
+						lifetime: 15
+						speed: 6
+						hitAir: true
+						lightning: 3
+						lightningDamage: 80
+						lightningCone: 359
+						lightningLengthRand: 3
+						lightningLength: 4
+						lightningColor: 626f9b
+						"status": "carbon-vanilla-shelled",
+						"statusDuration": 150
+						 }
+						 },
 	},
 	"requirements": [
 		{ "item": "chip", "amount": 95 },
