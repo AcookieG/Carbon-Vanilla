@@ -442,18 +442,17 @@
 					 "hittable": false,
 					 "reflectable": false,
 					 "absorbable": false,
-					 intervalBullets: 15,
+					 intervalBullets: 10,
 					 intervalRandomSpread: 0,
-					 intervalSpread: 6,
+					 intervalSpread: 18,
 					 intervalAngle: 180
 					 bulletInterval: 1,
 					 intervalBullet: {
 						type: BasicBulletType,
 						"sprite": "missile-large",
-						"drawSize": 400
-						"shrinkY": -1,
+						"drawSize": 200
 						"width": 15,
-						"height": 25,
+						"height": 15,
 						backColor: 626f9b
 						despawnHit: true,
 						"keepVelocity": false,
