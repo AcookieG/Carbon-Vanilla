@@ -442,21 +442,26 @@
 					 "hittable": false,
 					 "reflectable": false,
 					 "absorbable": false,
-					 intervalBullets: 4,
+					 intervalBullets: 15,
 					 intervalRandomSpread: 0,
-					 intervalSpread: 45,
+					 intervalSpread: 2,
 					 intervalAngle: 180
 					 bulletInterval: 1,
 					 intervalBullet: {
 						type: BasicBulletType,
+						"sprite": "missile-large",
+						"drawSize": 400
+						"shrinkY": -1,
+						"width": 15,
+						"height": 25,
 						backColor: 626f9b
 						despawnHit: true,
-						damage: 30,
+						damage: 15,
 						lifetime: 15
 						speed: 6
 						hitAir: true
 						lightning: 3
-						lightningDamage: 80
+						lightningDamage: 15
 						lightningCone: 359
 						lightningLengthRand: 3
 						lightningLength: 4
