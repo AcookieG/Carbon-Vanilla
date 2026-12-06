@@ -444,8 +444,8 @@
 					 "absorbable": false,
 					 intervalBullets: 15,
 					 intervalRandomSpread: 0,
-					 intervalSpread: 2,
-					 intervalAngle: 0
+					 intervalSpread: 6,
+					 intervalAngle: 180
 					 bulletInterval: 1,
 					 intervalBullet: {
 						type: BasicBulletType,
@@ -456,6 +456,7 @@
 						"height": 25,
 						backColor: 626f9b
 						despawnHit: true,
+						"keepVelocity": false,
 						damage: 15,
 						lifetime: 5
 						speed: 8
