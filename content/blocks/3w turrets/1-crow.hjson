@@ -415,9 +415,9 @@
 					 "hittable": false,
 					 "reflectable": false,
 					 "absorbable": false,
-					 intervalBullets: 15,
+					 intervalBullets: 30,
 					 intervalRandomSpread: 0,
-					 intervalSpread: 12,
+					 intervalSpread: 6,
 					 intervalAngle: 180
 					 bulletInterval: 1,
 					 intervalBullet: {
