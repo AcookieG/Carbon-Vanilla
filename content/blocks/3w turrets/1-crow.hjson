@@ -122,6 +122,8 @@
 				"outlineLayerOffset": -0.002,
 				"suffix": "-wing2"
 				"mirror": false
+				"moveY": -8,
+				"moveX": 0,
 				},
 			]
 		},
@@ -129,8 +131,8 @@
 			"type": "RegionPart",
 			"suffix": "-rifle",
 			"under": true,
-			"layerOffset": 0.00,
-			"outlineLayerOffset": -0.00,
+			"layerOffset": 0.001,
+			"outlineLayerOffset": -0.001,
 			"moveY": -8,
 			"moveX": 0,
 			"mirror": false
@@ -141,7 +143,7 @@
 				colorTo: 6cb7f5
 				color: 6cb7f500
 				"blending": "additive",
-				"layerOffset": 0.001,
+				"layerOffset": -0.00,
 				"progress": {
 					"type": "warmup",
 					"op": "blend",
