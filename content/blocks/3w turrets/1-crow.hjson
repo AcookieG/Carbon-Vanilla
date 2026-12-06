@@ -208,7 +208,7 @@
 		"flex-joint": {
 			"type": "BasicBulletType",
 			"sprite": "missile-large",
-			"damage": 3260,
+			"damage": 3250,
 			"width": 15,
 			"height": 25,
 			"smokeEffect": "shootBigSmoke"
@@ -292,7 +292,7 @@
 				fragBullet: {
 					"type": "BasicBulletType",
 					"sprite": "missile-large",
-					"damage": 655,
+					"damage": 650,
 					"width": 15,
 					"height": 25,
 					"smokeEffect": "shootBigSmoke"
@@ -320,7 +320,7 @@
 					"speed": 20,
 					"pierce": true,
 					"pierceCap": 40
-					"pierceBuilding": false
+					"pierceBuilding": true
 					"hitAir": true
 					"drawSize": 400
 					"shrinkY": -1,
