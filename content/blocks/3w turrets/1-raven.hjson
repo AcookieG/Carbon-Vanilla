@@ -5,13 +5,13 @@
 	"squareSprite": false,
 	"health": 5300,
 	"size": 4,
-	"reload": 420,
+	"reload": 240,
 	"maxAmmo": 100,
 	"shake": 15,
 	"recoil": 6,
 	"range": 1000,
 	"ammoUseEffect": "casing3Double",
-	"shootSound": "chargeCorvus"
+	"shootSound": "acceleratorLaunch"
 	"restitution": 0.01,
 	"cooldownTime": 180,
 	"minWarmup": 0.7
@@ -31,101 +31,6 @@
 	"drawer": {
 	"type": "drawTurret",
 	"parts": [
-		{
-		"type": "RegionPart",
-		"suffix": "-main",
-		"layerOffset": 0.003,
-		"outlineLayerOffset": -0.003,
-		"moveY": 0,
-		"moveX": 0,
-		"mirror": false
-		"progress": "warmup"
-			"children": [
-				{
-				"type": "RegionPart",
-				colorTo: 6cb7f5
-				color: 6cb7f500
-				"blending": "additive",
-				"layerOffset": 0.003,
-				"progress": {
-					"type": "warmup",
-					"op": "blend",
-					"other": "heat",
-					"amount": 0.5
-					},
-				"outline": false,
-				"suffix": "-main-blur"
-				"mirror": false
-					},
-					{
-				"type": "RegionPart",
-				colorTo: ffffff00
-				color: c9926f
-				"blending": "additive",
-				"layerOffset": 0.003,
-				"progress": {
-					"type": "warmup",
-					"op": "blend",
-					"other": "heat",
-					"amount": 0.25
-					},
-				"outline": false,
-				"suffix": "-main-blur2"
-			"mirror": false
-			},
-			]
-		},
-				{
-		"type": "RegionPart",
-		"suffix": "-wing",
-		"layerOffset": 0.002,
-		"outlineLayerOffset": -0.002,
-		"moveY": 8,
-		"moveX": 0,
-		"mirror": false
-		"progress": "warmup"
-		"children": [
-			{
-				"type": "RegionPart",
-				"layerOffset": 0.002,
-				"progress": "recoil",
-				"outlineLayerOffset": -0.002,
-				"suffix": "-wing2"
-				"mirror": false
-				"moveY": -8,
-				"moveX": 0,
-				},
-			]
-		},
-		{
-			"type": "RegionPart",
-			"suffix": "-rifle",
-			"under": true,
-			"layerOffset": 0.001,
-			"outlineLayerOffset": -0.001,
-			"moveY": -8,
-			"moveX": 0,
-			"mirror": false
-			"progress": "recoil"
-			"children": [
-				{
-				"type": "RegionPart",
-				colorTo: 6cb7f5
-				color: 6cb7f500
-				"blending": "additive",
-				"layerOffset": -0.00,
-				"progress": {
-					"type": "warmup",
-					"op": "blend",
-					"other": "heat",
-					"amount": 0.5
-				},
-				"outline": false,
-				"suffix": "-heat"
-				"mirror": false
-				},
-			]
-		},
 {
 "type": "shapePart",
 "y": 0,
@@ -254,10 +159,11 @@
 	"ammoTypes": {
 		"shell": {
 			"type": "BasicBulletType",
+			reloadMultiplier: 0.5,
 			"sprite": "clear",
 			"damage": 0,
-			"lifetime": 100,
-			"speed": 10,
+			"lifetime": 50,
+			"speed": 20,
 			"collidesAir": false,
 			"collidesGround": false,
 			"collidesTiles": false,
@@ -268,7 +174,7 @@
 			intervalRandomSpread: 0,
 			intervalSpread: 12,
 			intervalAngle: 180
-			bulletInterval: 2,
+			bulletInterval: 1,
 			intervalBullet: {
 				type: BasicBulletType,
 				"smokeEffect": none
@@ -279,6 +185,7 @@
 				despawnHit: true,
 				"keepVelocity": false,
 				damage: 0,
+				"knockback": 2,
 				lifetime: 5
 				speed: 10
 				hitAir: true
@@ -304,9 +211,9 @@
 			"hittable": false,
 			"reflectable": false,
 			"absorbable": false,
-			intervalBullets: 15,
+			intervalBullets: 12,
 			intervalRandomSpread: 0,
-			intervalSpread: 8,
+			intervalSpread: 12,
 			intervalAngle: 180
 			bulletInterval: 2,
 			intervalBullet: {
@@ -319,6 +226,7 @@
 				despawnHit: true,
 				"keepVelocity": false,
 				damage: 0,
+				"knockback": 1.5,
 				lifetime: 5
 				speed: 10
 				hitAir: true
