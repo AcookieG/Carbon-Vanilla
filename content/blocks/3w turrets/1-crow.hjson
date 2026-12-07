@@ -1,5 +1,5 @@
 {
-	"name": "Atlas",
+	"name": "Crow",
 	"description": "An extremely precise long-range turret. Someone lost their sword of light :D.",
 	"type": "ItemTurret",
 	"squareSprite": false,

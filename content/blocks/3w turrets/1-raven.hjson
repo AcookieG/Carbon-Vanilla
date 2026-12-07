@@ -1,0 +1,389 @@
+{
+	"name": "Raven",
+	"description": "A concentrated EMP blaster.",
+	"type": "ItemTurret",
+	"squareSprite": false,
+	"health": 5300,
+	"size": 4,
+	"reload": 420,
+	"maxAmmo": 100,
+	"shake": 15,
+	"recoil": 6,
+	"range": 1000,
+	"ammoUseEffect": "casing3Double",
+	"shootSound": "chargeCorvus"
+	"restitution": 0.01,
+	"cooldownTime": 180,
+	"minWarmup": 0.7
+	"warmupMaintainTime": 180
+	"moveWhileCharging": false
+	"shootCone": 0.01,
+	"rotateSpeed": 0.45,
+	"hasPower": true
+	"consumes": {
+		"power": 30
+		"coolant": {
+		"amount": 1.5
+		}
+	},
+	"coolantMultiplier": 0.3
+	"shootEffect": none
+	"drawer": {
+	"type": "drawTurret",
+	"parts": [
+		{
+		"type": "RegionPart",
+		"suffix": "-main",
+		"layerOffset": 0.003,
+		"outlineLayerOffset": -0.003,
+		"moveY": 0,
+		"moveX": 0,
+		"mirror": false
+		"progress": "warmup"
+			"children": [
+				{
+				"type": "RegionPart",
+				colorTo: 6cb7f5
+				color: 6cb7f500
+				"blending": "additive",
+				"layerOffset": 0.003,
+				"progress": {
+					"type": "warmup",
+					"op": "blend",
+					"other": "heat",
+					"amount": 0.5
+					},
+				"outline": false,
+				"suffix": "-main-blur"
+				"mirror": false
+					},
+					{
+				"type": "RegionPart",
+				colorTo: ffffff00
+				color: c9926f
+				"blending": "additive",
+				"layerOffset": 0.003,
+				"progress": {
+					"type": "warmup",
+					"op": "blend",
+					"other": "heat",
+					"amount": 0.25
+					},
+				"outline": false,
+				"suffix": "-main-blur2"
+			"mirror": false
+			},
+			]
+		},
+				{
+		"type": "RegionPart",
+		"suffix": "-wing",
+		"layerOffset": 0.002,
+		"outlineLayerOffset": -0.002,
+		"moveY": 8,
+		"moveX": 0,
+		"mirror": false
+		"progress": "warmup"
+		"children": [
+			{
+				"type": "RegionPart",
+				"layerOffset": 0.002,
+				"progress": "recoil",
+				"outlineLayerOffset": -0.002,
+				"suffix": "-wing2"
+				"mirror": false
+				"moveY": -8,
+				"moveX": 0,
+				},
+			]
+		},
+		{
+			"type": "RegionPart",
+			"suffix": "-rifle",
+			"under": true,
+			"layerOffset": 0.001,
+			"outlineLayerOffset": -0.001,
+			"moveY": -8,
+			"moveX": 0,
+			"mirror": false
+			"progress": "recoil"
+			"children": [
+				{
+				"type": "RegionPart",
+				colorTo: 6cb7f5
+				color: 6cb7f500
+				"blending": "additive",
+				"layerOffset": -0.00,
+				"progress": {
+					"type": "warmup",
+					"op": "blend",
+					"other": "heat",
+					"amount": 0.5
+				},
+				"outline": false,
+				"suffix": "-heat"
+				"mirror": false
+				},
+			]
+		},
+{
+"type": "shapePart",
+"y": 0,
+"hollow": true,
+"circle": true,
+"layer": 110,
+"color": "f3e979",
+"stroke": 0,
+"strokeTo": 1.7,
+"radiusTo": 10,
+"radius": 10
+},
+{
+"type": "HaloPart",
+"y": 0,
+"radius": 4,
+"tri": true,
+"layer": 110,
+"color": "f3e979",
+"haloRotateSpeed": 1.7,
+"shapeRotation": 180,
+"haloRadius": 10,
+"haloRadiusTo": 10,
+"stroke": 0,
+"strokeTo": 2,
+"shapes": 4,
+"triLengthTo": 6,
+"triLength": 0
+}
+{
+"type": "HaloPart",
+"y": 0,
+"radius": 4,
+"tri": true,
+"layer": 110,
+"color": "f3e979",
+"haloRotateSpeed": -1.7,
+"shapeRotation": 0,
+"haloRadius": 10,
+"haloRadiusTo": 10,
+"stroke": 0,
+"strokeTo": 2,
+"shapes": 4,
+"triLengthTo": 6,
+"triLength": 0
+}
+{
+	"type": "HaloPart",
+	"y": 0,
+	"radius": 0,
+	"radiusTo": 5,
+	"sides": 4,
+	"layer": 110,
+	"color": "f3e979",
+	"hollow": true,
+	"haloRotateSpeed": 0,
+	"shapeRotateSpeed": 0,
+	"haloRotation": 45,
+	"shapeRotation": 0,
+	"haloRadius": 19,
+	"haloRadiusTo": 19,
+	"stroke": 0,
+	"strokeTo": 1,
+	"shapes": 4,
+}
+{
+	"type": "HaloPart",
+	"y": 0,
+	"radius": 0,
+	"radiusTo": 5,
+	"sides": 4,
+	"layer": 110,
+	"color": "f3e979",
+	"hollow": true,
+	"haloRotateSpeed": 0,
+	"shapeRotateSpeed": 0,
+	"haloRotation": 55,
+	"shapeRotation": -10,
+	"haloRadius": 19,
+	"haloRadiusTo": 19,
+	"stroke": 0,
+	"strokeTo": 1,
+	"shapes": 4,
+}
+{
+	"type": "HaloPart",
+	"y": 0,
+	"radius": 0,
+	"radiusTo": 2,
+	"sides": 4,
+	"layer": 110,
+	"color": "f3e979",
+	"hollow": true,
+	"haloRotateSpeed": 0,
+	"shapeRotateSpeed": 0,
+	"haloRotation": -5,
+	"shapeRotation": 50,
+	"haloRadius": 16,
+	"haloRadiusTo": 16,
+	"stroke": 0,
+	"strokeTo": 0.5,
+	"shapes": 4,
+}
+{
+	"type": "HaloPart",
+	"y": 0,
+	"radius": 0,
+	"radiusTo": 2,
+	"sides": 4,
+	"layer": 110,
+	"color": "f3e979",
+	"hollow": true,
+	"haloRotateSpeed": 0,
+	"shapeRotateSpeed": 0,
+	"haloRotation": 25,
+	"shapeRotation": 20,
+	"haloRadius": 16,
+	"haloRadiusTo": 16,
+	"stroke": 0,
+	"strokeTo": 0.5,
+	"shapes": 4,
+}
+	]
+	},
+	"ammoPerShot": 30,
+	"ammoTypes": {
+		"shell": {
+			"type": "BasicBulletType",
+			"sprite": "clear",
+			"damage": 0,
+			"lifetime": 50,
+			"speed": 20,
+			"collidesAir": false,
+			"collidesGround": false,
+			"collidesTiles": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			intervalBullets: 15,
+			intervalRandomSpread: 0,
+			intervalSpread: 12,
+			intervalAngle: 180
+			bulletInterval: 1,
+			intervalBullet: {
+				type: BasicBulletType,
+				"smokeEffect": none
+				"despawnEffect": none
+				"hitEffect": none
+				"smokeEffect": none
+				"sprite": "clear",
+				despawnHit: true,
+				"keepVelocity": false,
+				damage: 0,
+				lifetime: 5
+				speed: 10
+				hitAir: true
+				lightning: 1
+				lightningDamage: 50
+				lightningCone: 0
+				lightningLengthRand: 3
+				lightningLength: 4
+				lightningColor: 626f9b
+				"status": "carbon-vanilla-shelled",
+				"statusDuration": 150
+			}
+		},
+		"surge-alloy": {
+			"type": "BasicBulletType",
+			"sprite": "clear",
+			"damage": 0,
+			"lifetime": 50,
+			"speed": 20,
+			"collidesAir": false,
+			"collidesGround": false,
+			"collidesTiles": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			intervalBullets: 15,
+			intervalRandomSpread: 0,
+			intervalSpread: 8,
+			intervalAngle: 180
+			bulletInterval: 1,
+			intervalBullet: {
+				type: BasicBulletType,
+				"smokeEffect": none
+				"despawnEffect": none
+				"hitEffect": none
+				"smokeEffect": none
+				"sprite": "clear",
+				despawnHit: true,
+				"keepVelocity": false,
+				damage: 0,
+				lifetime: 5
+				speed: 10
+				hitAir: true
+				lightning: 1
+				lightningDamage: 30
+				lightningCone: 0
+				lightningLengthRand: 2
+				lightningLength: 5
+			}
+		},
+			"phase-fabric": {
+				"type": "BasicBulletType",
+				"sprite": "large-orb",
+				"backColor": f4ba6e
+				"damage": 0,
+				"lifetime": 50,
+				"speed": 20,
+				"width": 15,
+				"height": 15,
+				"drawSize": 400
+				"shrinkY": 0,
+				"collidesAir": false,
+				"collidesGround": false,
+				"collidesTiles": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				intervalBullets: 20,
+				intervalRandomSpread: 0,
+				intervalSpread: 9,
+				intervalAngle: 180
+				bulletInterval: 1,
+				intervalBullet: {
+					type: BasicBulletType,
+					"smokeEffect": none
+					"despawnEffect": none
+					"hitEffect": none
+					"smokeEffect": none
+					"sprite": "clear",
+					despawnHit: true,
+					"keepVelocity": false,
+					damage: 0,
+					lifetime: 5
+					speed: 15
+					hitAir: true
+					lightning: 1
+					lightningDamage: 15
+					lightningCone: 0
+					lightningLengthRand: 2
+					lightningLength: 2
+					lightningColor: f4ba6e
+					"status": "carbon-vanilla-emp",
+					"statusDuration": 150
+					}
+				},
+	},
+	"requirements": [
+		{ "item": "chip", "amount": 95 },
+		{ "item": "circuit", "amount": 120 },
+		{ "item": "phase-decay", "amount": 360 },
+		{ "item": "surge-alloy", "amount": 410 },
+		{ "item": "flex-joint", "amount": 350 },
+		{ "item": "plastanium", "amount": 1210 }, 
+		{ "item": "metaglass", "amount": 1100 }
+	],
+	"category": "turret",
+	"research": "1-crow"
+}

@@ -1,0 +1,9 @@
+{
+  "localizedName": "EMP Blasted",
+  "transitionDamage": 54
+  "show": true,
+  "affinities": [
+    "wet",
+  ],
+  "effect": "electrified",
+}
