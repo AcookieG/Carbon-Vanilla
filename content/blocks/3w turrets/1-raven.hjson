@@ -21,7 +21,7 @@
 	"rotateSpeed": 0.45,
 	"hasPower": true
 	"consumes": {
-		"power": 30
+		"power": 60
 		"coolant": {
 		"amount": 1.5
 		}
