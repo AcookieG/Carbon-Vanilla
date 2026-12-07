@@ -403,46 +403,6 @@
 						hitEffect: none
 			}
 		},
-						"shell": {
-					 "type": "BasicBulletType",
-					 "sprite": "clear",
-					 "damage": 0,
-					 "lifetime": 50,
-					 "speed": 20,
-					 "collidesAir": false,
-					 "collidesGround": false,
-					 "collidesTiles": false,
-					 "hittable": false,
-					 "reflectable": false,
-					 "absorbable": false,
-					 intervalBullets: 15,
-					 intervalRandomSpread: 0,
-					 intervalSpread: 12,
-					 intervalAngle: 180
-					 bulletInterval: 1,
-					 intervalBullet: {
-						type: BasicBulletType,
-						"smokeEffect": none
-						"despawnEffect": none
-						"hitEffect": none
-						"smokeEffect": none
-						"sprite": "clear",
-						despawnHit: true,
-						"keepVelocity": false,
-						damage: 0,
-						lifetime: 5
-						speed: 10
-						hitAir: true
-						lightning: 1
-						lightningDamage: 50
-						lightningCone: 0
-						lightningLengthRand: 3
-						lightningLength: 4
-						lightningColor: 626f9b
-						"status": "carbon-vanilla-shelled",
-						"statusDuration": 150
-						 }
-						 },
 	},
 	"requirements": [
 		{ "item": "chip", "amount": 95 },
