@@ -190,7 +190,7 @@
 				speed: 10
 				hitAir: true
 				lightning: 1
-				lightningDamage: 50
+				lightningDamage: 40
 				lightningCone: 0
 				lightningLengthRand: 3
 				lightningLength: 4
@@ -232,7 +232,7 @@
 				speed: 10
 				hitAir: true
 				lightning: 1
-				lightningDamage: 30
+				lightningDamage: 20
 				lightningCone: 0
 				lightningLengthRand: 2
 				lightningLength: 5
@@ -275,7 +275,7 @@
 					speed: 20
 					hitAir: true
 					lightning: 1
-					lightningDamage: 10
+					lightningDamage: 6
 					lightningCone: 0
 					lightningLengthRand: 2
 					lightningLength: 2
