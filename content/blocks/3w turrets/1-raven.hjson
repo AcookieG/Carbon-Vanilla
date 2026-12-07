@@ -197,6 +197,7 @@
 				lightningColor: 626f9b
 				"status": "carbon-vanilla-shelled",
 				"statusDuration": 150
+				hitSound: acceleratorLightning1
 			}
 		},
 		"surge-alloy": {
@@ -235,6 +236,7 @@
 				lightningCone: 0
 				lightningLengthRand: 2
 				lightningLength: 5
+				hitSound: acceleratorLightning1
 			}
 		},
 			"phase-fabric": {
@@ -280,6 +282,7 @@
 					lightningColor: f4ba6e
 					"status": "carbon-vanilla-emp",
 					"statusDuration": 450
+					hitSound: acceleratorLightning1
 					}
 				},
 	},
