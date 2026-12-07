@@ -6,7 +6,7 @@
 	"health": 5300,
 	"size": 4,
 	"reload": 480,
-	"maxAmmo": 200,
+	"maxAmmo": 70,
 	"shake": 15,
 	"recoil": 6,
 	"range": 1000,
@@ -156,9 +156,10 @@
 }
 	]
 	},
-	"ammoPerShot": 80,
+	"ammoPerShot": 30,
 	"ammoTypes": {
 		"flex-joint": {
+			ammoMultiplier: 1
 			"type": "BasicBulletType",
 			"sprite": "missile-large",
 			"damage": 3250,
@@ -240,6 +241,7 @@
 				}
 		},
 				"phase-fabric": {
+					ammoMultiplier: 1
 					"type": "LaserBulletType",
 					lightColor: 8ec8ff
 					colors: [
