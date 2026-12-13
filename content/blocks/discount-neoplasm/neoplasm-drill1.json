@@ -1,0 +1,17 @@
+{
+	"name": "Neoplasm Vein",
+	"type": "wall"
+	"requirements": [
+		{
+			"item": "copper",
+			"amount": 3
+		},
+		{
+			"item": "lead",
+			"amount": 3
+		},
+	]
+	"size": 1
+	"health": 40
+	"category": "defense"
+}
